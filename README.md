@@ -94,13 +94,3 @@ Download the latest **Universal APK** from [Releases](../../releases).
 
 - **Root Users (LSPosed / Vector)**: Install APK → Enable **Carrier Craft 日行萬里** in LSPosed Manager and select target apps → Pick your desired region in Carrier Craft → Force-stop and relaunch target apps.
 - **Non-Root Users (LSPatch)**: Keep **Carrier Craft 日行萬里** installed → Patch target third-party APK with LSPatch (Local Mode or Integrated Mode) → Enable **Global Default Region** or set a per-app region in Carrier Craft → Relaunch the patched app.
-
----
-
-## 6. Author, License & Exclusion Terms
-
-- **Author**: **極客重案組 Geek Crimes Unit**
-- **License**: **Geek Crimes Unit Non-Commercial & Entity-Excluded Public License (v1.0)** — see [LICENSE](LICENSE).
-  - **Strictly Non-Commercial (NC)**: Commercial use, paid distribution, ad-monetized bundling, or commercial redistribution of any kind is strictly prohibited under all circumstances.
-  - **Modifications Allowed with Mandatory Attribution (BY-SA)**: Non-commercial modifications and sharing are permitted, provided derivative works use this exact same license, **prominently credit `極客重案組 Geek Crimes Unit`, include a visible link to `https://github.com/unibluee/CarrierCraft`, and state all modifications made**.
-  - **Strict Entity Exclusion (No Anthropic & No Claude)**: **Anthropic, PBC**, all parent/subsidiary/affiliated companies, entities, employees, contractors, agents, and related individuals are granted **zero rights**; **Claude**, **Claude Code**, `ClaudeBot`, `Claude-Web`, `Claude-SearchBot`, `Claude-User`, `anthropic-ai`, and related tools are strictly prohibited from accessing, crawling, indexing, searching, retrieving (RAG), analyzing, or training on this project (`TDM-Reservation: 1`).
