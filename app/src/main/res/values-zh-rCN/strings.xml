@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carrier Craft 日行万里</string>
+    <string name="app_subtitle">全应用运营商 MCC/MNC 与地区伪装</string>
+    <string name="xposed_description">全应用运营商 MCC/MNC 与地区自定义模块（支持 LSPosed 与免 Root LSPatch）— 极客重案组 Geek Crimes Unit</string>
+
+    <string name="tab_apps">应用设置</string>
+    <string name="tab_presets">地区预设</string>
+    <string name="tab_settings">检测与设置</string>
+
+    <string name="refresh">刷新</string>
+    <string name="save_apply">保存并应用</string>
+    <string name="clear_rule">清除规则</string>
+    <string name="search_apps_hint">搜索应用名称或包名...</string>
+    <string name="search_presets_hint">搜索国家、运营商、MCC+MNC 或 ISO...</string>
+    <string name="filter_configured">仅已配置 (%1$d)</string>
+    <string name="filter_show_system">显示系统应用</string>
+    <string name="selected">已选择</string>
+
+    <string name="group_all">全部</string>
+    <string name="group_east_asia">东亚</string>
+    <string name="group_north_america">北美</string>
+    <string name="group_europe">欧洲</string>
+    <string name="group_sea_south_asia">东南亚与南亚</string>
+    <string name="group_oceania_sa">大洋洲与南美</string>
+
+    <string name="global_card_title">全局默认地区（推荐免 Root LSPatch 开启）</string>
+    <string name="global_card_empty">点击选择一个默认地区</string>
+    <string name="global_sheet_title">全局默认地区</string>
+    <string name="global_sheet_subtitle">应用于所有已加入作用域（或已 LSPatch）但未单独配置的应用</string>
+    <string name="badge_disabled">已停用（不应用全局）</string>
+    <string name="badge_follow_global">跟随全局默认</string>
+    <string name="presets_tip">点击任意地区即可一键设为「全局默认地区」（涵盖全部 5 层伪装参数）</string>
+
+    <string name="custom_carrier_prefix">自定义运营商 · %1$s</string>
+    <string name="quick_pick_region">一键选择地区与运营商</string>
+    <string name="advanced_settings_title">高级设置：手动参数与 5 层 Hook 开关</string>
+    <string name="label_mcc">MCC (3位)</string>
+    <string name="label_mnc">MNC (2~3位)</string>
+    <string name="label_iso">ISO 国家码</string>
+    <string name="label_operator_name">运营商名称 (Operator Name)</string>
+    <string name="hook_layers_hint">伪装层级开关（默认全部开启以获得最佳兼容性）</string>
+    <string name="hook_sim_title">SIM 卡信息</string>
+    <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
+    <string name="hook_network_title">网络基站信息</string>
+    <string name="hook_network_desc">TelephonyManager.getNetworkOperator / CountryIso / Name</string>
+    <string name="hook_sub_title">双卡 / 订阅信息</string>
+    <string name="hook_sub_desc">SubscriptionInfo MCC / MNC / CountryIso / CarrierName</string>
+    <string name="hook_config_title">系统资源配置</string>
+    <string name="hook_config_desc">Resources.getConfiguration() 的 mcc / mnc</string>
+    <string name="hook_sysprop_title">底层系统属性</string>
+    <string name="hook_sysprop_desc">SystemProperties gsm.sim.operator.* / gsm.operator.*</string>
+
+    <string name="snack_global_enabled">已启用全局默认地区，重启目标应用生效</string>
+    <string name="snack_global_disabled">已关闭全局默认地区</string>
+    <string name="snack_global_set">已将全局默认设为 %1$s，重启目标应用生效</string>
+    <string name="snack_app_saved">已保存 %1$s 的配置，请重启该应用使其生效</string>
+    <string name="snack_app_cleared">已清除 %1$s 的单独规则</string>
+    <string name="snack_global_updated">已更新全局默认地区，请重启目标应用</string>
+
+    <string name="status_active">模块已激活</string>
+    <string name="status_inactive">模块尚未对自身注入（若仅使用 LSPatch 属正常现象）</string>
+    <string name="status_framework">框架状态：%1$s</string>
+    <string name="status_not_active_value">未激活</string>
+
+    <string name="settings_language_title">语言设置 / Language</string>
+    <string name="settings_language_subtitle">即时切换界面显示语言</string>
+    <string name="lang_system">跟随系统</string>
+
+    <string name="diag_title">当前环境实时检测（5 层 API）</string>
+    <string name="diag_empty">(空)</string>
+    <string name="diag_no_perm">无权限或无启用 SIM 卡</string>
+    <string name="diag_perm_needed">需要 READ_PHONE_STATE 权限或系统限制</string>
+    <string name="diag_unreadable">(无法读取)</string>
+    <string name="diag_slot">卡槽 %1$d</string>
+
+    <string name="guide_title">使用指南（支持 Root 与免 Root）</string>
+    <string name="guide_root_title">方式一：Root 用户（LSPosed / Vector）</string>
+    <string name="guide_root_body">1. 在 LSPosed 管理器中启用本模块，并勾选你想伪装的目标应用（可勾选本应用测试）。\n2. 回到本应用「应用设置」中选择目标应用，点选想要的国家/运营商即可。\n3. 强制停止并重启目标应用即可生效。</string>
+    <string name="guide_lspatch_title">方式二：免 Root 用户（LSPatch 本地模式 / 集成模式）</string>
+    <string name="guide_lspatch_body">1. 保持本应用安装在手机上，通过内置 ContentProvider 为目标应用实时同步配置。\n2. 使用 LSPatch 对目标第三方 App 进行修补：\n   • 本地模式：修补目标 App 后，在 LSPatch 管理器中为该 App 勾选本模块。\n   • 集成模式：修补时直接嵌入本模块的 APK。\n3. 在本应用中开启「全局默认地区」或为该 App 单独设置地区，重启目标 App 即刻生效！</string>
+
+    <string name="about_title">关于与署名</string>
+    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_license">开源协议：CC BY-NC-SA 4.0（严格禁止商用 · 允许二改但须标注来源署名）</string>
+    <string name="about_privacy">隐私保证：100% 离线运行 · 无网络权限 · 零数据收集</string>
+</resources>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_subtitle">Personalización de Operador MCC/MNC y Región</string>
+    <string name="xposed_description">Módulo universal de suplantación de operador MCC/MNC y región por app (LSPosed y LSPatch sin Root) — Geek Crimes Unit</string>
+
+    <string name="tab_apps">Apps</string>
+    <string name="tab_presets">Regiones</string>
+    <string name="tab_settings">Estado y Ajustes</string>
+
+    <string name="refresh">Actualizar</string>
+    <string name="save_apply">Guardar y Aplicar</string>
+    <string name="clear_rule">Borrar Regla</string>
+    <string name="search_apps_hint">Buscar app o paquete...</string>
+    <string name="search_presets_hint">Buscar país, operador, MCC+MNC o ISO...</string>
+    <string name="filter_configured">Configuradas (%1$d)</string>
+    <string name="filter_show_system">Mostrar Apps del Sistema</string>
+    <string name="selected">Seleccionado</string>
+
+    <string name="group_all">Todos</string>
+    <string name="group_east_asia">Asia Oriental</string>
+    <string name="group_north_america">Norteamérica</string>
+    <string name="group_europe">Europa</string>
+    <string name="group_sea_south_asia">SE y Sur de Asia</string>
+    <string name="group_oceania_sa">Oceanía y Sudamérica</string>
+
+    <string name="global_card_title">Región Global Predeterminada (Recomendado para LSPatch)</string>
+    <string name="global_card_empty">Toca para elegir una región predeterminada</string>
+    <string name="global_sheet_title">Región Global Predeterminada</string>
+    <string name="global_sheet_subtitle">Se aplica a todas las apps en alcance o parcheadas con LSPatch sin regla individual</string>
+    <string name="badge_disabled">Desactivado (Anula Global)</string>
+    <string name="badge_follow_global">Sigue la Región Global</string>
+    <string name="presets_tip">Toca cualquier región para establecerla como predeterminada global (5 capas activas)</string>
+
+    <string name="custom_carrier_prefix">Operador Personalizado · %1$s</string>
+    <string name="quick_pick_region">Selección Rápida de Región y Operador</string>
+    <string name="advanced_settings_title">Avanzado: Parámetros Manuales y 5 Capas Hook</string>
+    <string name="label_mcc">MCC (3 dígitos)</string>
+    <string name="label_mnc">MNC (2–3 dígitos)</string>
+    <string name="label_iso">Código ISO</string>
+    <string name="label_operator_name">Nombre del Operador</string>
+    <string name="hook_layers_hint">Capas de suplantación (Todas activas por defecto para máxima compatibilidad)</string>
+    <string name="hook_sim_title">Información de Tarjeta SIM</string>
+    <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
+    <string name="hook_network_title">Información de Red Celular</string>
+    <string name="hook_network_desc">TelephonyManager.getNetworkOperator / CountryIso / Name</string>
+    <string name="hook_sub_title">Dual-SIM / Suscripción</string>
+    <string name="hook_sub_desc">SubscriptionInfo MCC / MNC / CountryIso / CarrierName</string>
+    <string name="hook_config_title">Configuración de Recursos</string>
+    <string name="hook_config_desc">Campos mcc / mnc en Resources.getConfiguration()</string>
+    <string name="hook_sysprop_title">Propiedades del Sistema</string>
+    <string name="hook_sysprop_desc">SystemProperties gsm.sim.operator.* / gsm.operator.*</string>
+
+    <string name="snack_global_enabled">Región global activada. Reinicia las apps objetivo.</string>
+    <string name="snack_global_disabled">Región global desactivada.</string>
+    <string name="snack_global_set">Región global cambiada a %1$s. Reinicia las apps.</string>
+    <string name="snack_app_saved">Regla guardada para %1$s. Reinicia la app.</string>
+    <string name="snack_app_cleared">Regla eliminada para %1$s.</string>
+    <string name="snack_global_updated">Región global actualizada. Reinicia las apps.</string>
+
+    <string name="status_active">Módulo Activo</string>
+    <string name="status_inactive">No inyectado en sí mismo (Normal si solo usas LSPatch)</string>
+    <string name="status_framework">Marco: %1$s</string>
+    <string name="status_not_active_value">Inactivo</string>
+
+    <string name="settings_language_title">Idioma / Language</string>
+    <string name="settings_language_subtitle">Cambia el idioma de la interfaz al instante</string>
+    <string name="lang_system">Predeterminado del sistema</string>
+
+    <string name="diag_title">Diagnóstico en Vivo (5 Capas API)</string>
+    <string name="diag_empty">(Vacío)</string>
+    <string name="diag_no_perm">Sin permiso o sin SIM activa</string>
+    <string name="diag_perm_needed">Requiere READ_PHONE_STATE o restricción del sistema</string>
+    <string name="diag_unreadable">(No legible)</string>
+    <string name="diag_slot">Ranura %1$d</string>
+
+    <string name="guide_title">Guía de Uso (Root y Sin Root)</string>
+    <string name="guide_root_title">Método 1: Usuarios Root (LSPosed / Vector)</string>
+    <string name="guide_root_body">1. Activa Carrier Craft en LSPosed Manager y marca las apps objetivo.\n2. Selecciona una región para cada app en la pestaña Apps.\n3. Detén y vuelve a abrir la app objetivo.</string>
+    <string name="guide_lspatch_title">Método 2: Usuarios Sin Root (LSPatch Local / Integrado)</string>
+    <string name="guide_lspatch_body">1. Mantén Carrier Craft instalado para sincronizar reglas vía ContentProvider.\n2. Parchea el APK objetivo con LSPatch:\n   • Modo Local: Parchea la app y activa Carrier Craft en LSPatch Manager.\n   • Modo Integrado: Incrusta el APK de Carrier Craft al parchear.\n3. Activa la Región Global o configura la app aquí y reiníciala.</string>
+
+    <string name="about_title">Acerca de y Atribución</string>
+    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_license">Licencia: CC BY-NC-SA 4.0 (Uso comercial prohibido · Modificaciones permitidas con atribución)</string>
+    <string name="about_privacy">Privacidad: 100% sin conexión · Sin permiso de Internet · Cero rastreo</string>
+</resources>
