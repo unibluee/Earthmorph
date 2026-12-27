@@ -29,7 +29,7 @@
 ## ¿Por qué Earthmorph?
 Extiende la personalización de operador MCC/MNC a **todas las aplicaciones de Android**, sin herramientas sobrecargadas:
 - **Más de 45 regiones y operadores preconfigurados**: Selección en un toque, sin búsquedas manuales.
-- **3 estilos de interfaz y colores**: Cambia al instante entre **Material UI**, **MIUIX** y **Cristal Líquido**, con **color dinámico del sistema (Monet)** y **6 paletas predefinidas**.
+- **Interfaz Material 3 limpia**: Compatible con color dinámico del sistema (Monet) en Android 12+ y tema claro/oscuro.
 - **12 idiomas**: Menú emergente instantáneo (`zh-HK`, `zh-CN`, `en`, `es`, `ja`, `ko`, `fr`, `de`, `ru`, `pt-BR`, `ar`, `vi`).
 - **Root y Sin Root**: Basado en Xposed API 82 para **LSPosed / Vector** y **LSPatch (Local e Integrado)**.
 

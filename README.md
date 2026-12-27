@@ -29,7 +29,7 @@
 ## Why Earthmorph?
 Extends per-app SIM carrier MCC/MNC customization from single-brand system tools to **every Android app**, without bloated hardware-spoofing suites:
 - **45+ pre-filled global regions & carriers**: One-tap selection, no manual ITU table lookup.
-- **3 UI styles & custom colors**: Switch live between **Material UI**, **MIUIX**, and **Liquid Glass**, with **System Dynamic Color (Monet)** and **6 preset palettes**.
+- **Clean Material 3 UI**: Supports Android 12+ System Dynamic Color (Monet) and light/dark themes.
 - **12 languages**: Instant popup language menu (`zh-HK`, `zh-CN`, `en`, `es`, `ja`, `ko`, `fr`, `de`, `ru`, `pt-BR`, `ar`, `vi`).
 - **Root & Non-Root**: Built on Xposed API 82 for **LSPosed / Vector** and **LSPatch (Local & Integrated)**.
 

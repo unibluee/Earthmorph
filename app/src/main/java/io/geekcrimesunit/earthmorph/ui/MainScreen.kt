@@ -1,9 +1,7 @@
 package io.geekcrimesunit.earthmorph.ui
 
-import android.os.Build
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
@@ -27,11 +25,9 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Apps
-import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.CheckCircle
 import androidx.compose.material.icons.filled.ChevronRight
 import androidx.compose.material.icons.filled.Language
-import androidx.compose.material.icons.filled.Palette
 import androidx.compose.material.icons.filled.Public
 import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Search
@@ -59,7 +55,6 @@ import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.TopAppBar
-import androidx.compose.material3.TopAppBarDefaults
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
@@ -82,19 +77,12 @@ import io.geekcrimesunit.earthmorph.R
 import io.geekcrimesunit.earthmorph.data.CarrierPresets
 import io.geekcrimesunit.earthmorph.data.ConfigRepository
 import io.geekcrimesunit.earthmorph.data.LocaleHelper
-import io.geekcrimesunit.earthmorph.data.ThemeSettings
-import io.geekcrimesunit.earthmorph.data.UiStyle
 import io.geekcrimesunit.earthmorph.model.AppSpoofConfig
 import io.geekcrimesunit.earthmorph.model.CarrierPreset
 import io.geekcrimesunit.earthmorph.model.RegionGroup
 import io.geekcrimesunit.earthmorph.model.SpoofStoreData
 import io.geekcrimesunit.earthmorph.ui.components.AppConfigBottomSheet
 import io.geekcrimesunit.earthmorph.ui.components.PresetSelectableRow
-import io.geekcrimesunit.earthmorph.ui.theme.LocalIsDarkTheme
-import io.geekcrimesunit.earthmorph.ui.theme.LocalUiStyle
-import io.geekcrimesunit.earthmorph.ui.theme.PresetColorPalettes
-import io.geekcrimesunit.earthmorph.ui.theme.StyledAppBackground
-import io.geekcrimesunit.earthmorph.ui.theme.StyledCard
 import io.geekcrimesunit.earthmorph.xposed.ModuleStatus
 import kotlinx.coroutines.launch
 import java.util.Locale
@@ -103,14 +91,10 @@ import java.util.Locale
 @Composable
 fun MainScreen(
     viewModel: MainViewModel,
-    themeSettings: ThemeSettings,
-    onThemeSettingsChanged: (ThemeSettings) -> Unit,
     onLanguageSelected: (String) -> Unit,
 ) {
     val context = LocalContext.current
     val locale = remember(context) { LocaleHelper.currentLocale(context) }
-    val uiStyle = LocalUiStyle.current
-    val dark = LocalIsDarkTheme.current
 
     val storeData by viewModel.storeData.collectAsState()
     val installedApps by viewModel.installedApps.collectAsState()
@@ -130,116 +114,99 @@ fun MainScreen(
         }
     }
 
-    val navBarContainerColor = when (uiStyle) {
-        UiStyle.LIQUID_GLASS -> if (dark) Color.White.copy(alpha = 0.08f) else Color.White.copy(alpha = 0.65f)
-        UiStyle.MIUIX -> if (dark) Color(0xFF141416) else Color.White
-        UiStyle.MATERIAL -> MaterialTheme.colorScheme.surface
-    }
-
-    StyledAppBackground {
-        Scaffold(
-            containerColor = Color.Transparent,
-            topBar = {
-                TopAppBar(
-                    colors = TopAppBarDefaults.topAppBarColors(
-                        containerColor = Color.Transparent
-                    ),
-                    title = {
-                        Column {
-                            Text(stringResource(R.string.app_name), fontWeight = FontWeight.Bold)
-                            Text(
-                                text = stringResource(R.string.app_subtitle),
-                                style = MaterialTheme.typography.labelSmall,
-                                color = MaterialTheme.colorScheme.onSurfaceVariant
-                            )
+    Scaffold(
+        topBar = {
+            TopAppBar(
+                title = {
+                    Column {
+                        Text(stringResource(R.string.app_name), fontWeight = FontWeight.Bold)
+                        Text(
+                            text = stringResource(R.string.app_subtitle),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                },
+                actions = {
+                    if (currentTab == 0) {
+                        IconButton(onClick = { viewModel.loadInstalledApps() }) {
+                            Icon(Icons.Default.Refresh, contentDescription = stringResource(R.string.refresh))
                         }
-                    },
-                    actions = {
-                        if (currentTab == 0) {
-                            IconButton(onClick = { viewModel.loadInstalledApps() }) {
-                                Icon(Icons.Default.Refresh, contentDescription = stringResource(R.string.refresh))
-                            }
-                        } else if (currentTab == 2) {
-                            IconButton(onClick = { viewModel.refreshDiagnostics(context) }) {
-                                Icon(Icons.Default.Refresh, contentDescription = stringResource(R.string.refresh))
-                            }
+                    } else if (currentTab == 2) {
+                        IconButton(onClick = { viewModel.refreshDiagnostics(context) }) {
+                            Icon(Icons.Default.Refresh, contentDescription = stringResource(R.string.refresh))
                         }
                     }
+                }
+            )
+        },
+        snackbarHost = { SnackbarHost(snackbarHostState) },
+        bottomBar = {
+            NavigationBar {
+                NavigationBarItem(
+                    selected = currentTab == 0,
+                    onClick = { currentTab = 0 },
+                    icon = { Icon(Icons.Default.Apps, contentDescription = null) },
+                    label = { Text(stringResource(R.string.tab_apps)) }
                 )
-            },
-            snackbarHost = { SnackbarHost(snackbarHostState) },
-            bottomBar = {
-                NavigationBar(
-                    containerColor = navBarContainerColor,
-                    tonalElevation = if (uiStyle == UiStyle.MATERIAL) 3.dp else 0.dp
-                ) {
-                    NavigationBarItem(
-                        selected = currentTab == 0,
-                        onClick = { currentTab = 0 },
-                        icon = { Icon(Icons.Default.Apps, contentDescription = null) },
-                        label = { Text(stringResource(R.string.tab_apps)) }
-                    )
-                    NavigationBarItem(
-                        selected = currentTab == 1,
-                        onClick = { currentTab = 1 },
-                        icon = { Icon(Icons.Default.Public, contentDescription = null) },
-                        label = { Text(stringResource(R.string.tab_presets)) }
-                    )
-                    NavigationBarItem(
-                        selected = currentTab == 2,
-                        onClick = {
-                            currentTab = 2
-                            viewModel.refreshDiagnostics(context)
-                        },
-                        icon = { Icon(Icons.Default.Settings, contentDescription = null) },
-                        label = { Text(stringResource(R.string.tab_settings)) }
-                    )
-                }
+                NavigationBarItem(
+                    selected = currentTab == 1,
+                    onClick = { currentTab = 1 },
+                    icon = { Icon(Icons.Default.Public, contentDescription = null) },
+                    label = { Text(stringResource(R.string.tab_presets)) }
+                )
+                NavigationBarItem(
+                    selected = currentTab == 2,
+                    onClick = {
+                        currentTab = 2
+                        viewModel.refreshDiagnostics(context)
+                    },
+                    icon = { Icon(Icons.Default.Settings, contentDescription = null) },
+                    label = { Text(stringResource(R.string.tab_settings)) }
+                )
             }
-        ) { innerPadding ->
-            Box(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .padding(innerPadding)
-            ) {
-                when (currentTab) {
-                    0 -> AppsTab(
-                        storeData = storeData,
-                        apps = installedApps,
-                        isLoading = isLoadingApps,
-                        locale = locale,
-                        onToggleGlobal = { enabled ->
-                            val fallback = storeData.globalConfig
-                                ?: AppSpoofConfig.fromPreset(CarrierPresets.all.first())
-                            viewModel.updateGlobalConfig(enabled, fallback)
-                            showNotice(
-                                context.getString(
-                                    if (enabled) R.string.snack_global_enabled else R.string.snack_global_disabled
-                                )
+        }
+    ) { innerPadding ->
+        Box(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(innerPadding)
+        ) {
+            when (currentTab) {
+                0 -> AppsTab(
+                    storeData = storeData,
+                    apps = installedApps,
+                    isLoading = isLoadingApps,
+                    locale = locale,
+                    onToggleGlobal = { enabled ->
+                        val fallback = storeData.globalConfig
+                            ?: AppSpoofConfig.fromPreset(CarrierPresets.all.first())
+                        viewModel.updateGlobalConfig(enabled, fallback)
+                        showNotice(
+                            context.getString(
+                                if (enabled) R.string.snack_global_enabled else R.string.snack_global_disabled
                             )
-                        },
-                        onEditGlobal = { editingGlobal = true },
-                        onSelectApp = { editingApp = it }
-                    )
+                        )
+                    },
+                    onEditGlobal = { editingGlobal = true },
+                    onSelectApp = { editingApp = it }
+                )
 
-                    1 -> PresetsTab(
-                        storeData = storeData,
-                        locale = locale,
-                        onPickAsGlobal = { preset ->
-                            val cfg = AppSpoofConfig.fromPreset(preset, enabled = true)
-                            viewModel.updateGlobalConfig(true, cfg)
-                            showNotice(context.getString(R.string.snack_global_set, preset.displayTitle(locale)))
-                        }
-                    )
+                1 -> PresetsTab(
+                    storeData = storeData,
+                    locale = locale,
+                    onPickAsGlobal = { preset ->
+                        val cfg = AppSpoofConfig.fromPreset(preset, enabled = true)
+                        viewModel.updateGlobalConfig(true, cfg)
+                        showNotice(context.getString(R.string.snack_global_set, preset.displayTitle(locale)))
+                    }
+                )
 
-                    2 -> SettingsAndDiagnosticsTab(
-                        diagnostics = diagnostics,
-                        themeSettings = themeSettings,
-                        onThemeSettingsChanged = onThemeSettingsChanged,
-                        onRefresh = { viewModel.refreshDiagnostics(context) },
-                        onLanguageSelected = onLanguageSelected,
-                    )
-                }
+                2 -> SettingsAndDiagnosticsTab(
+                    diagnostics = diagnostics,
+                    onRefresh = { viewModel.refreshDiagnostics(context) },
+                    onLanguageSelected = onLanguageSelected,
+                )
             }
         }
     }
@@ -312,11 +279,17 @@ private fun AppsTab(
             .fillMaxSize()
             .padding(horizontal = 16.dp)
     ) {
-        StyledCard(
+        Card(
             modifier = Modifier
                 .fillMaxWidth()
                 .clickable(onClick = onEditGlobal),
-            emphasized = storeData.globalEnabled
+            colors = CardDefaults.cardColors(
+                containerColor = if (storeData.globalEnabled) {
+                    MaterialTheme.colorScheme.primaryContainer
+                } else {
+                    MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.6f)
+                }
+            )
         ) {
             Row(
                 modifier = Modifier
@@ -359,7 +332,6 @@ private fun AppsTab(
             modifier = Modifier.fillMaxWidth(),
             placeholder = { Text(stringResource(R.string.search_apps_hint)) },
             leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
-            shape = RoundedCornerShape(16.dp),
             singleLine = true
         )
 
@@ -416,11 +388,17 @@ private fun AppListItemCard(
     locale: Locale,
     onClick: () -> Unit,
 ) {
-    StyledCard(
+    Card(
         modifier = Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick),
-        emphasized = perAppConfig?.enabled == true
+        colors = CardDefaults.cardColors(
+            containerColor = if (perAppConfig != null && perAppConfig.enabled) {
+                MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.45f)
+            } else {
+                MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.35f)
+            }
+        )
     ) {
         Row(
             modifier = Modifier
@@ -537,7 +515,6 @@ private fun PresetsTab(
             modifier = Modifier.fillMaxWidth(),
             placeholder = { Text(stringResource(R.string.search_presets_hint)) },
             leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
-            shape = RoundedCornerShape(16.dp),
             singleLine = true
         )
 
@@ -588,8 +565,6 @@ private fun PresetsTab(
 @Composable
 private fun SettingsAndDiagnosticsTab(
     diagnostics: DiagnosticSnapshot,
-    themeSettings: ThemeSettings,
-    onThemeSettingsChanged: (ThemeSettings) -> Unit,
     onRefresh: () -> Unit,
     onLanguageSelected: (String) -> Unit,
 ) {
@@ -612,7 +587,6 @@ private fun SettingsAndDiagnosticsTab(
         // Module status banner
         Card(
             modifier = Modifier.fillMaxWidth(),
-            shape = RoundedCornerShape(20.dp),
             colors = CardDefaults.cardColors(
                 containerColor = if (active) Color(0xFFDCFCE7) else MaterialTheme.colorScheme.errorContainer
             )
@@ -643,119 +617,8 @@ private fun SettingsAndDiagnosticsTab(
             }
         }
 
-        // Appearance & UI Style Card (Material UI / MIUIX / Liquid Glass + Dynamic/Preset Colors)
-        StyledCard(modifier = Modifier.fillMaxWidth()) {
-            Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Icon(Icons.Default.Palette, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
-                    Spacer(Modifier.width(8.dp))
-                    Text(
-                        text = stringResource(R.string.settings_appearance_title),
-                        style = MaterialTheme.typography.titleMedium,
-                        fontWeight = FontWeight.Bold
-                    )
-                }
-
-                Text(
-                    text = stringResource(R.string.settings_ui_style),
-                    style = MaterialTheme.typography.labelMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    val styles = listOf(
-                        UiStyle.MATERIAL to R.string.style_material,
-                        UiStyle.MIUIX to R.string.style_miuix,
-                        UiStyle.LIQUID_GLASS to R.string.style_liquid_glass,
-                    )
-                    styles.forEach { (style, labelRes) ->
-                        FilterChip(
-                            selected = themeSettings.uiStyle == style,
-                            onClick = { onThemeSettingsChanged(themeSettings.copy(uiStyle = style)) },
-                            label = { Text(stringResource(labelRes), maxLines = 1) },
-                            modifier = Modifier.weight(1f)
-                        )
-                    }
-                }
-
-                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clickable {
-                                onThemeSettingsChanged(
-                                    themeSettings.copy(useDynamicColor = !themeSettings.useDynamicColor)
-                                )
-                            },
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Text(
-                            text = stringResource(R.string.color_dynamic),
-                            style = MaterialTheme.typography.bodyMedium,
-                            fontWeight = FontWeight.Medium
-                        )
-                        Switch(
-                            checked = themeSettings.useDynamicColor,
-                            onCheckedChange = {
-                                onThemeSettingsChanged(themeSettings.copy(useDynamicColor = it))
-                            }
-                        )
-                    }
-                }
-
-                Text(
-                    text = stringResource(R.string.color_preset),
-                    style = MaterialTheme.typography.labelMedium,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    PresetColorPalettes.forEachIndexed { index, palette ->
-                        val selected = !themeSettings.useDynamicColor && themeSettings.presetColorIndex == index
-                        Box(
-                            modifier = Modifier
-                                .size(36.dp)
-                                .clip(CircleShape)
-                                .background(palette.previewColor)
-                                .border(
-                                    width = if (selected) 3.dp else 1.dp,
-                                    color = if (selected) MaterialTheme.colorScheme.onSurface else Color.White.copy(alpha = 0.5f),
-                                    shape = CircleShape
-                                )
-                                .clickable {
-                                    onThemeSettingsChanged(
-                                        themeSettings.copy(
-                                            useDynamicColor = false,
-                                            presetColorIndex = index
-                                        )
-                                    )
-                                },
-                            contentAlignment = Alignment.Center
-                        ) {
-                            if (selected) {
-                                Icon(
-                                    imageVector = Icons.Default.Check,
-                                    contentDescription = null,
-                                    tint = Color.White,
-                                    modifier = Modifier.size(18.dp)
-                                )
-                            }
-                        }
-                    }
-                }
-            }
-        }
-
         // Click-to-popup Language Picker Row
-        StyledCard(
+        Card(
             modifier = Modifier
                 .fillMaxWidth()
                 .clickable { showLanguageDialog = true }
@@ -796,7 +659,7 @@ private fun SettingsAndDiagnosticsTab(
         }
 
         // Live 5-layer diagnostics
-        StyledCard(modifier = Modifier.fillMaxWidth()) {
+        Card(modifier = Modifier.fillMaxWidth()) {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -829,7 +692,7 @@ private fun SettingsAndDiagnosticsTab(
         }
 
         // Usage Guide
-        StyledCard(modifier = Modifier.fillMaxWidth()) {
+        Card(modifier = Modifier.fillMaxWidth()) {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(
                     text = stringResource(R.string.guide_title),
@@ -860,7 +723,12 @@ private fun SettingsAndDiagnosticsTab(
         }
 
         // About & License Card
-        StyledCard(modifier = Modifier.fillMaxWidth()) {
+        Card(
+            modifier = Modifier.fillMaxWidth(),
+            colors = CardDefaults.cardColors(
+                containerColor = MaterialTheme.colorScheme.surfaceVariant.copy(alpha = 0.55f)
+            )
+        ) {
             Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(
                     text = stringResource(R.string.about_title),
