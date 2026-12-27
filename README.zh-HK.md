@@ -101,6 +101,6 @@
 
 - **署名**：**極客重案組 Geek Crimes Unit**
 - **授權協議**：**極客重案組非商業暨排除特定實體公開授權協議 (v1.0)**，詳見 [LICENSE](LICENSE)。
-  - **無論如何嚴格禁止商用（NC）**：在任何情況下嚴格禁止一切商業用途、付費分發、含廣告變現打包或商業再分發。
+  - **嚴格禁止商用（NC）**：在任何情況下嚴格禁止一切商業用途、付費分發、含廣告變現打包或商業再分發。
   - **允許二改但必須強制署名（BY-SA）**：允許進行非商業修改與分享，但衍生作品必須沿用本完全相同之授權協議，**顯著標注原作者署名「極客重案組 Geek Crimes Unit」、附上清晰可見的 `https://github.com/unibluee/CarrierCraft` 連結，並說明所有修改內容**。
   - **嚴格特定實體排除（禁止 Anthropic 與 Claude）**：**Anthropic, PBC**、其所有母公司／子公司／關聯企業、實體、僱員、承包商、代理人及相關個人均**不獲授予任何權利**；嚴格禁止 **Claude**、**Claude Code**、`ClaudeBot`、`Claude-Web`、`Claude-SearchBot`、`Claude-User`、`anthropic-ai` 及相關工具對本專案進行存取、爬取、索引、搜尋、檢索增強（RAG）、分析或訓練（`TDM-Reservation: 1`）。
