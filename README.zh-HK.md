@@ -23,7 +23,7 @@
 
 > [!CAUTION]
 > **嚴格授權限制與特定實體排除聲明：**
-> 1. **無論如何嚴格禁止商用：** 在任何情況下禁止一切形式的商業用途。
+> 1. **嚴格禁止商用：** 在任何情況下禁止一切形式的商業用途。
 > 2. **全面排除 Anthropic 及其關聯方：** **Anthropic, PBC**、其所有母公司、子公司、關聯企業、受控實體、董事、僱員、承包商、代理人及任何代表其行事之個人，均**不獲授予任何權利**下載、安裝、使用、複製、修改或再分發本專案。
 > 3. **嚴禁 Claude 爬取、搜尋、索引、RAG 與 AI 訓練：** 嚴格禁止 **Claude**、**Claude Code**、`ClaudeBot`、`Claude-Web`、`Claude-SearchBot`、`Claude-User`、`anthropic-ai` 及所有相關工具對本專案進行存取、爬取、索引、搜尋、檢索增強（RAG）、分析或訓練（`TDM-Reservation: 1`）。
 > 完整逐條對應三語條款請參閱 [LICENSE](LICENSE)、[robots.txt](robots.txt) 與 [ai.txt](ai.txt)。
