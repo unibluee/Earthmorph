@@ -12,7 +12,7 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher"
         android:supportsRtl="true"
-        android:theme="@style/Theme.CarrierCraft">
+        android:theme="@style/Theme.Earthmorph">
 
         <meta-data
             android:name="xposedmodule"
@@ -28,10 +28,10 @@
             android:value="true" />
         <meta-data
             android:name="xposedhomepage"
-            android:value="https://github.com/unibluee/CarrierCraft" />
+            android:value="https://github.com/unibluee/Earthmorph" />
         <meta-data
             android:name="xposedsource"
-            android:value="https://github.com/unibluee/CarrierCraft" />
+            android:value="https://github.com/unibluee/Earthmorph" />
 
         <activity
             android:name=".MainActivity"
@@ -46,7 +46,7 @@
         <!-- Read-only ContentProvider for LSPatch (Local & Integrated non-root modes) -->
         <provider
             android:name=".provider.ConfigProvider"
-            android:authorities="io.geekcrimesunit.carriercraft.provider"
+            android:authorities="io.geekcrimesunit.earthmorph.provider"
             android:exported="true"
             tools:ignore="ExportedContentProvider" />
     </application>

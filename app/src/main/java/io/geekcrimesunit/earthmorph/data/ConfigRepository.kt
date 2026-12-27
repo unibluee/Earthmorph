@@ -1,10 +1,10 @@
-package io.geekcrimesunit.carriercraft.data
+package io.geekcrimesunit.earthmorph.data
 
 import android.annotation.SuppressLint
 import android.content.Context
 import android.content.SharedPreferences
-import io.geekcrimesunit.carriercraft.model.AppSpoofConfig
-import io.geekcrimesunit.carriercraft.model.SpoofStoreData
+import io.geekcrimesunit.earthmorph.model.AppSpoofConfig
+import io.geekcrimesunit.earthmorph.model.SpoofStoreData
 
 enum class UiStyle(val key: String) {
     MATERIAL("material"),
@@ -24,14 +24,14 @@ data class ThemeSettings(
 )
 
 object ConfigRepository {
-    const val MODULE_PACKAGE = "io.geekcrimesunit.carriercraft"
-    const val PREFS_NAME = "carrier_craft_prefs"
+    const val MODULE_PACKAGE = "io.geekcrimesunit.earthmorph"
+    const val PREFS_NAME = "earthmorph_prefs"
     const val KEY_STORE_JSON = "spoof_store_json"
     const val KEY_LANGUAGE_TAG = "app_language_tag"
     const val KEY_UI_STYLE = "ui_style"
     const val KEY_USE_DYNAMIC_COLOR = "use_dynamic_color"
     const val KEY_PRESET_COLOR_INDEX = "preset_color_index"
-    const val PROVIDER_AUTHORITY = "io.geekcrimesunit.carriercraft.provider"
+    const val PROVIDER_AUTHORITY = "io.geekcrimesunit.earthmorph.provider"
 
     @SuppressLint("WorldReadableFiles")
     @Suppress("DEPRECATION")

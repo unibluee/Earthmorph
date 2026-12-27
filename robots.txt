@@ -1,7 +1,7 @@
 # ==============================================================================
-# Carrier Craft 日行萬里 — Crawler, Search & AI Indexing Exclusion Policy
-# Author: 極客重案組 Geek Crimes Unit
-# Repository: https://github.com/unibluee/CarrierCraft
+# Earthmorph 日行萬里 — Crawler, Search & AI Indexing Exclusion Policy
+# Author: Geek Crimes Unit 極客重案組
+# Repository: https://github.com/unibluee/Earthmorph
 # TDM-Reservation: 1
 #
 # [EN] Anthropic, PBC, all affiliated companies, entities, employees, contractors,

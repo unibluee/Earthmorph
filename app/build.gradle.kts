@@ -13,11 +13,11 @@ val keystoreProps = Properties().apply {
 }
 
 android {
-    namespace = "io.geekcrimesunit.carriercraft"
+    namespace = "io.geekcrimesunit.earthmorph"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "io.geekcrimesunit.carriercraft"
+        applicationId = "io.geekcrimesunit.earthmorph"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

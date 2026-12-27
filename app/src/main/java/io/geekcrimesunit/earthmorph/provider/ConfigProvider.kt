@@ -1,11 +1,11 @@
-package io.geekcrimesunit.carriercraft.provider
+package io.geekcrimesunit.earthmorph.provider
 
 import android.content.ContentProvider
 import android.content.ContentValues
 import android.database.Cursor
 import android.database.MatrixCursor
 import android.net.Uri
-import io.geekcrimesunit.carriercraft.data.ConfigRepository
+import io.geekcrimesunit.earthmorph.data.ConfigRepository
 
 /**
  * Read-only exported ContentProvider enabling non-root LSPatch (Local & Integrated modes)
@@ -48,7 +48,7 @@ class ConfigProvider : ContentProvider() {
         return cursor
     }
 
-    override fun getType(uri: Uri): String = "vnd.android.cursor.item/vnd.carriercraft.config"
+    override fun getType(uri: Uri): String = "vnd.android.cursor.item/vnd.earthmorph.config"
     override fun insert(uri: Uri, values: ContentValues?): Uri? = null
     override fun delete(uri: Uri, selection: String?, selectionArgs: Array<out String>?): Int = 0
     override fun update(

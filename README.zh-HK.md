@@ -1,13 +1,13 @@
 <!-- ai-policy: no-anthropic, no-claude, exclude-agents=ClaudeBot,Claude-Web,Claude-SearchBot,Claude-User,anthropic-ai,Claude,Claude-Code, tdm-reservation=1 -->
 <p align="center">
-  <img src="docs/icon.png" width="120" height="120" alt="Carrier Craft 日行萬里 圖標" />
+  <img src="docs/icon.png" width="120" height="120" alt="Earthmorph 日行萬里 圖標" />
 </p>
 
-<h1 align="center">Carrier Craft 日行萬里</h1>
+<h1 align="center">Earthmorph 日行萬里</h1>
 
 <p align="center">
   <strong>全應用運營商 MCC/MNC 與地區自定義模組（支援 Root LSPosed 與免 Root LSPatch）</strong><br/>
-  <em>署名：極客重案組 Geek Crimes Unit</em>
+  <em>署名：Geek Crimes Unit 極客重案組</em>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/包名-io.geekcrimesunit.carriercraft-1A56DB?style=flat-square" />
+  <img src="https://img.shields.io/badge/包名-io.geekcrimesunit.earthmorph-1A56DB?style=flat-square" />
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square" />
   <img src="https://img.shields.io/badge/Xposed-API%2082-8B5CF6?style=flat-square" />
   <img src="https://img.shields.io/badge/協議-嚴禁商用%20%7C%20排除%20Anthropic%2FClaude-EF4444?style=flat-square" />
@@ -26,7 +26,7 @@
 
 ---
 
-## 為何設計 Carrier Craft？
+## 為何設計 Earthmorph？
 將單一品牌的 SIM 運營商自定義擴展至**手機上所有應用**，去除臃腫硬體偽裝負擔：
 - **預填 45+ 全球地區與運營商**：一點即套用，無需手動查表。
 - **3 種介面風格與自定義配色**：即時切換 **Material UI**、**MIUIX** 與 **液態玻璃**，支援**系統取色（Monet）**及 **6 種預設配色**。
@@ -62,5 +62,5 @@
 ---
 
 ## 署名與協議
-**極客重案組 Geek Crimes Unit** · [極客重案組非商業暨排除特定實體公開授權協議 v1.0](LICENSE)
-- 嚴格禁止商用（NC）· 允許非商業二改並須標注署名及原連結 `https://github.com/unibluee/CarrierCraft`（BY-SA）· 全面排除 Anthropic 與 Claude。
+**Geek Crimes Unit 極客重案組** · [極客重案組非商業暨排除特定實體公開授權協議 v1.0](LICENSE)
+- 嚴格禁止商用（NC）· 允許非商業二改並須標注署名及原連結 `https://github.com/unibluee/Earthmorph`（BY-SA）· 全面排除 Anthropic 與 Claude。

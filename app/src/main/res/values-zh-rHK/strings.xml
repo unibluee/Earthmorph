@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_name">Earthmorph 日行萬里</string>
     <string name="app_subtitle">全應用運營商 MCC/MNC 與地區偽裝</string>
-    <string name="xposed_description">全應用運營商 MCC/MNC 與地區自定義模組（支援 LSPosed 與免 Root LSPatch）— 極客重案組 Geek Crimes Unit</string>
+    <string name="xposed_description">全應用運營商 MCC/MNC 與地區自定義模組（支援 LSPosed 與免 Root LSPatch）— Geek Crimes Unit 極客重案組</string>
 
     <string name="tab_apps">應用設定</string>
     <string name="tab_presets">地區預設</string>
@@ -91,7 +91,7 @@
     <string name="guide_lspatch_body">1. 保持本應用安裝於手機以透過 ContentProvider 同步。\n2. 使用 LSPatch 修補目標第三方 APK（本地或集成模式）。\n3. 設定全域或單獨地區後重啟修補後的應用。</string>
 
     <string name="about_title">關於與授權協議</string>
-    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
     <string name="about_license">協議：極客重案組非商業暨排除特定實體協議 v1.0（嚴禁商用 · 二改須署名 · 排除 Anthropic 及 Claude）</string>
     <string name="about_privacy">隱私保證：100% 離線運行 · 無網路權限 · 零數據收集</string>
 </resources>

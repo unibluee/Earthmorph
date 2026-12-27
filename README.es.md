@@ -1,13 +1,13 @@
 <!-- ai-policy: no-anthropic, no-claude, exclude-agents=ClaudeBot,Claude-Web,Claude-SearchBot,Claude-User,anthropic-ai,Claude,Claude-Code, tdm-reservation=1 -->
 <p align="center">
-  <img src="docs/icon.png" width="120" height="120" alt="Icono de Carrier Craft" />
+  <img src="docs/icon.png" width="120" height="120" alt="Icono de Earthmorph" />
 </p>
 
-<h1 align="center">Carrier Craft 日行萬里</h1>
+<h1 align="center">Earthmorph 日行萬里</h1>
 
 <p align="center">
   <strong>Módulo Universal de Operador MCC/MNC y Región por App (Root LSPosed y LSPatch sin Root)</strong><br/>
-  <em>Por 極客重案組 Geek Crimes Unit</em>
+  <em>Por Geek Crimes Unit 極客重案組</em>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Paquete-io.geekcrimesunit.carriercraft-1A56DB?style=flat-square" />
+  <img src="https://img.shields.io/badge/Paquete-io.geekcrimesunit.earthmorph-1A56DB?style=flat-square" />
   <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square" />
   <img src="https://img.shields.io/badge/Xposed-API%2082-8B5CF6?style=flat-square" />
   <img src="https://img.shields.io/badge/Licencia-No%20Comercial%20%7C%20Sin%20Anthropic%2FClaude-EF4444?style=flat-square" />
@@ -26,7 +26,7 @@
 
 ---
 
-## ¿Por qué Carrier Craft?
+## ¿Por qué Earthmorph?
 Extiende la personalización de operador MCC/MNC a **todas las aplicaciones de Android**, sin herramientas sobrecargadas:
 - **Más de 45 regiones y operadores preconfigurados**: Selección en un toque, sin búsquedas manuales.
 - **3 estilos de interfaz y colores**: Cambia al instante entre **Material UI**, **MIUIX** y **Cristal Líquido**, con **color dinámico del sistema (Monet)** y **6 paletas predefinidas**.
@@ -62,5 +62,5 @@ Descarga el **APK Universal** desde [Releases](../../releases).
 ---
 
 ## Autoría y Licencia
-**極客重案組 Geek Crimes Unit** · [Licencia Pública No Comercial y de Exclusión de Entidades v1.0](LICENSE)
-- Estrictamente No Comercial (NC) · Modificaciones no comerciales permitidas con atribución obligatoria y enlace a `https://github.com/unibluee/CarrierCraft` (BY-SA) · Excluye a Anthropic y Claude.
+**Geek Crimes Unit 極客重案組** · [Licencia Pública No Comercial y de Exclusión de Entidades v1.0](LICENSE)
+- Estrictamente No Comercial (NC) · Modificaciones no comerciales permitidas con atribución obligatoria y enlace a `https://github.com/unibluee/Earthmorph` (BY-SA) · Excluye a Anthropic y Claude.

@@ -1,4 +1,4 @@
-package io.geekcrimesunit.carriercraft.xposed
+package io.geekcrimesunit.earthmorph.xposed
 
 object ModuleStatus {
     fun isModuleActive(): Boolean = false

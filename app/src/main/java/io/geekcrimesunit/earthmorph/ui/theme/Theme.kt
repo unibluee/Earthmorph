@@ -1,4 +1,4 @@
-package io.geekcrimesunit.carriercraft.ui.theme
+package io.geekcrimesunit.earthmorph.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.BorderStroke
@@ -26,8 +26,8 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
-import io.geekcrimesunit.carriercraft.data.ThemeSettings
-import io.geekcrimesunit.carriercraft.data.UiStyle
+import io.geekcrimesunit.earthmorph.data.ThemeSettings
+import io.geekcrimesunit.earthmorph.data.UiStyle
 
 data class PresetPalette(
     val name: String,
@@ -187,7 +187,7 @@ val LocalUiStyle = staticCompositionLocalOf { UiStyle.MATERIAL }
 val LocalIsDarkTheme = staticCompositionLocalOf { false }
 
 @Composable
-fun CarrierCraftTheme(
+fun EarthmorphTheme(
     settings: ThemeSettings,
     darkTheme: Boolean = isSystemInDarkTheme(),
     content: @Composable () -> Unit

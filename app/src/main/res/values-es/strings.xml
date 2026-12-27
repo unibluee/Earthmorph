@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_name">Earthmorph 日行萬里</string>
     <string name="app_subtitle">Personalización de Operador MCC/MNC y Región</string>
     <string name="xposed_description">Módulo universal de operador MCC/MNC y región por app (LSPosed y LSPatch) — Geek Crimes Unit</string>
 
@@ -86,12 +86,12 @@
 
     <string name="guide_title">Guía de Uso (Root y Sin Root)</string>
     <string name="guide_root_title">Método 1: Root (LSPosed / Vector)</string>
-    <string name="guide_root_body">1. Activa Carrier Craft en LSPosed Manager y marca las apps objetivo.\n2. Selecciona una región en la pestaña Apps.\n3. Detén y reinicia las apps objetivo.</string>
+    <string name="guide_root_body">1. Activa Earthmorph en LSPosed Manager y marca las apps objetivo.\n2. Selecciona una región en la pestaña Apps.\n3. Detén y reinicia las apps objetivo.</string>
     <string name="guide_lspatch_title">Método 2: Sin Root (LSPatch Local / Integrado)</string>
-    <string name="guide_lspatch_body">1. Mantén Carrier Craft instalado para sincronizar vía ContentProvider.\n2. Parchea el APK con LSPatch (Modo Local o Integrado).\n3. Configura la región aquí y reinicia la app parcheada.</string>
+    <string name="guide_lspatch_body">1. Mantén Earthmorph instalado para sincronizar vía ContentProvider.\n2. Parchea el APK con LSPatch (Modo Local o Integrado).\n3. Configura la región aquí y reinicia la app parcheada.</string>
 
     <string name="about_title">Acerca de y Licencia</string>
-    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
     <string name="about_license">Licencia: No Comercial y Exclusión de Entidades v1.0 (Sin uso comercial · Atribución obligatoria · Excluye Anthropic y Claude)</string>
     <string name="about_privacy">Privacidad: 100% sin conexión · Sin permiso de Internet · Cero rastreo</string>
 </resources>

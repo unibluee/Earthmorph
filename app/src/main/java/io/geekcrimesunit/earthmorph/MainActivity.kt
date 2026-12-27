@@ -1,4 +1,4 @@
-package io.geekcrimesunit.carriercraft
+package io.geekcrimesunit.earthmorph
 
 import android.content.Context
 import android.os.Bundle
@@ -10,11 +10,11 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.viewmodel.compose.viewModel
-import io.geekcrimesunit.carriercraft.data.ConfigRepository
-import io.geekcrimesunit.carriercraft.data.LocaleHelper
-import io.geekcrimesunit.carriercraft.ui.MainScreen
-import io.geekcrimesunit.carriercraft.ui.MainViewModel
-import io.geekcrimesunit.carriercraft.ui.theme.CarrierCraftTheme
+import io.geekcrimesunit.earthmorph.data.ConfigRepository
+import io.geekcrimesunit.earthmorph.data.LocaleHelper
+import io.geekcrimesunit.earthmorph.ui.MainScreen
+import io.geekcrimesunit.earthmorph.ui.MainViewModel
+import io.geekcrimesunit.earthmorph.ui.theme.EarthmorphTheme
 
 class MainActivity : ComponentActivity() {
 
@@ -27,7 +27,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             var themeSettings by remember { mutableStateOf(ConfigRepository.loadThemeSettings(this)) }
-            CarrierCraftTheme(settings = themeSettings) {
+            EarthmorphTheme(settings = themeSettings) {
                 val vm: MainViewModel = viewModel()
                 MainScreen(
                     viewModel = vm,

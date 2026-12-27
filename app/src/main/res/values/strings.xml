@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_name">Earthmorph 日行萬里</string>
     <string name="app_subtitle">Per-App Carrier MCC/MNC &amp; Region Spoofer</string>
     <string name="xposed_description">Universal per-app carrier MCC/MNC &amp; region customization module (LSPosed &amp; LSPatch) — Geek Crimes Unit</string>
 
@@ -86,12 +86,12 @@
 
     <string name="guide_title">User Guide (Root &amp; Non-Root)</string>
     <string name="guide_root_title">Method 1: Root (LSPosed / Vector)</string>
-    <string name="guide_root_body">1. Enable Carrier Craft in LSPosed Manager and check target apps.\n2. Pick a region in the Apps tab.\n3. Force-stop and relaunch target apps.</string>
+    <string name="guide_root_body">1. Enable Earthmorph in LSPosed Manager and check target apps.\n2. Pick a region in the Apps tab.\n3. Force-stop and relaunch target apps.</string>
     <string name="guide_lspatch_title">Method 2: Non-Root (LSPatch Local / Integrated)</string>
-    <string name="guide_lspatch_body">1. Keep Carrier Craft installed for ContentProvider sync.\n2. Patch target APK with LSPatch (Local or Integrated mode).\n3. Set Global Default or per-app region here, then relaunch the patched app.</string>
+    <string name="guide_lspatch_body">1. Keep Earthmorph installed for ContentProvider sync.\n2. Patch target APK with LSPatch (Local or Integrated mode).\n3. Set Global Default or per-app region here, then relaunch the patched app.</string>
 
     <string name="about_title">About &amp; License</string>
-    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
     <string name="about_license">License: Geek Crimes Unit Non-Commercial &amp; Entity-Excluded v1.0 (No Commercial · Attribution Required · Excludes Anthropic &amp; Claude)</string>
     <string name="about_privacy">Privacy: 100% Offline · Zero Internet Permission · Zero Tracking</string>
 </resources>

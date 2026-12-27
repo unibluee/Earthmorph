@@ -1,7 +1,7 @@
-package io.geekcrimesunit.carriercraft.model
+package io.geekcrimesunit.earthmorph.model
 
 import androidx.annotation.StringRes
-import io.geekcrimesunit.carriercraft.R
+import io.geekcrimesunit.earthmorph.R
 import org.json.JSONObject
 import java.util.Locale
 

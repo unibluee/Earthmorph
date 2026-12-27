@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_name">Earthmorph 日行萬里</string>
     <string name="app_subtitle">Personnalisation d\'Opérateur MCC/MNC et Région</string>
     <string name="xposed_description">Module universel d\'opérateur MCC/MNC par application (LSPosed &amp; LSPatch) — Geek Crimes Unit</string>
 
@@ -91,7 +91,7 @@
     <string name="guide_lspatch_body">1. Gardez cette app installée pour la synchro ContentProvider.\n2. Patchez l\'APK cible avec LSPatch.\n3. Définissez la région ici puis redémarrez l\'app patchée.</string>
 
     <string name="about_title">À propos et Licence</string>
-    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
     <string name="about_license">Licence : Non Commerciale &amp; Exclusion d\'Entités v1.0 (Usage commercial interdit · Attribution requise · Exclut Anthropic &amp; Claude)</string>
     <string name="about_privacy">Confidentialité : 100% hors ligne · Sans permission Internet · Zéro collecte</string>
 </resources>

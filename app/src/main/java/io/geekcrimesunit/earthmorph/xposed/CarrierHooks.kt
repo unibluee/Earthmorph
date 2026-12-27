@@ -1,4 +1,4 @@
-package io.geekcrimesunit.carriercraft.xposed
+package io.geekcrimesunit.earthmorph.xposed
 
 import android.content.res.Configuration
 import android.content.res.Resources
@@ -7,7 +7,7 @@ import android.telephony.TelephonyManager
 import de.robv.android.xposed.XC_MethodHook
 import de.robv.android.xposed.XposedBridge
 import de.robv.android.xposed.XposedHelpers
-import io.geekcrimesunit.carriercraft.model.AppSpoofConfig
+import io.geekcrimesunit.earthmorph.model.AppSpoofConfig
 import java.util.concurrent.atomic.AtomicBoolean
 
 object CarrierHooks {

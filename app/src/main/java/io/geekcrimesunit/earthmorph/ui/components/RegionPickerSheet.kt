@@ -1,4 +1,4 @@
-package io.geekcrimesunit.carriercraft.ui.components
+package io.geekcrimesunit.earthmorph.ui.components
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.clickable
@@ -49,12 +49,12 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import io.geekcrimesunit.carriercraft.R
-import io.geekcrimesunit.carriercraft.data.CarrierPresets
-import io.geekcrimesunit.carriercraft.data.LocaleHelper
-import io.geekcrimesunit.carriercraft.model.AppSpoofConfig
-import io.geekcrimesunit.carriercraft.model.CarrierPreset
-import io.geekcrimesunit.carriercraft.model.RegionGroup
+import io.geekcrimesunit.earthmorph.R
+import io.geekcrimesunit.earthmorph.data.CarrierPresets
+import io.geekcrimesunit.earthmorph.data.LocaleHelper
+import io.geekcrimesunit.earthmorph.model.AppSpoofConfig
+import io.geekcrimesunit.earthmorph.model.CarrierPreset
+import io.geekcrimesunit.earthmorph.model.RegionGroup
 import java.util.Locale
 
 @OptIn(ExperimentalMaterial3Api::class)

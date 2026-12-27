@@ -1,4 +1,4 @@
-package io.geekcrimesunit.carriercraft.xposed
+package io.geekcrimesunit.earthmorph.xposed
 
 import android.app.Application
 import android.content.Context
@@ -10,10 +10,10 @@ import de.robv.android.xposed.XSharedPreferences
 import de.robv.android.xposed.XposedBridge
 import de.robv.android.xposed.XposedHelpers
 import de.robv.android.xposed.callbacks.XC_LoadPackage
-import io.geekcrimesunit.carriercraft.data.ConfigRepository
-import io.geekcrimesunit.carriercraft.model.AppSpoofConfig
-import io.geekcrimesunit.carriercraft.model.SpoofStoreData
-import io.geekcrimesunit.carriercraft.provider.ConfigProvider
+import io.geekcrimesunit.earthmorph.data.ConfigRepository
+import io.geekcrimesunit.earthmorph.model.AppSpoofConfig
+import io.geekcrimesunit.earthmorph.model.SpoofStoreData
+import io.geekcrimesunit.earthmorph.provider.ConfigProvider
 
 class XposedEntry : IXposedHookLoadPackage {
 
@@ -27,7 +27,7 @@ class XposedEntry : IXposedHookLoadPackage {
         // Channel A: XSharedPreferences (fast, works immediately in Root LSPosed)
         val xspConfig = loadFromXSharedPreferences(pkg)
         if (xspConfig != null) {
-            XposedBridge.log("[CarrierCraft] [$pkg] Loaded via XSharedPreferences -> ${xspConfig.operatorNumeric} (${xspConfig.iso})")
+            XposedBridge.log("[Earthmorph] [$pkg] Loaded via XSharedPreferences -> ${xspConfig.operatorNumeric} (${xspConfig.iso})")
             CarrierHooks.installIfNeeded(lpparam.classLoader, xspConfig)
             return
         }
@@ -43,21 +43,21 @@ class XposedEntry : IXposedHookLoadPackage {
                         val ctx = param.args.firstOrNull() as? Context ?: return
                         val providerConfig = loadFromContentProvider(ctx, pkg)
                         if (providerConfig != null) {
-                            XposedBridge.log("[CarrierCraft] [$pkg] Loaded via ContentProvider (LSPatch) -> ${providerConfig.operatorNumeric} (${providerConfig.iso})")
+                            XposedBridge.log("[Earthmorph] [$pkg] Loaded via ContentProvider (LSPatch) -> ${providerConfig.operatorNumeric} (${providerConfig.iso})")
                             CarrierHooks.installIfNeeded(lpparam.classLoader, providerConfig)
                         }
                     }
                 }
             )
         }.onFailure {
-            XposedBridge.log("[CarrierCraft] Failed to hook Application.attach for $pkg: ${it.message}")
+            XposedBridge.log("[Earthmorph] Failed to hook Application.attach for $pkg: ${it.message}")
         }
     }
 
     private fun hookSelfStatus(classLoader: ClassLoader) {
         runCatching {
             val statusClass = XposedHelpers.findClass(
-                "io.geekcrimesunit.carriercraft.xposed.ModuleStatus",
+                "io.geekcrimesunit.earthmorph.xposed.ModuleStatus",
                 classLoader
             )
             XposedHelpers.findAndHookMethod(

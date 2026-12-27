@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_name">Earthmorph 日行萬里</string>
     <string name="app_subtitle">Подмена оператора MCC/MNC и региона</string>
     <string name="xposed_description">Универсальный модуль подмены MCC/MNC и региона (LSPosed и LSPatch) — Geek Crimes Unit</string>
 
@@ -91,7 +91,7 @@
     <string name="guide_lspatch_body">1. Не удаляйте это приложение (нужен ContentProvider).\n2. Пропатчите нужный APK через LSPatch.\n3. Задайте регион здесь и перезапустите пропатченное приложение.</string>
 
     <string name="about_title">О программе и лицензия</string>
-    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
     <string name="about_license">Лицензия: Некоммерческая с исключением организаций v1.0 (Без коммерции · Указание авторства · Исключает Anthropic и Claude)</string>
     <string name="about_privacy">Приватность: 100% офлайн · Без доступа в интернет · Ноль телеметрии</string>
 </resources>

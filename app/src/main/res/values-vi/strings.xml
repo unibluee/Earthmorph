@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_name">Earthmorph 日行萬里</string>
     <string name="app_subtitle">Tùy chỉnh nhà mạng MCC/MNC &amp; khu vực theo ứng dụng</string>
     <string name="xposed_description">Mô-đun tùy chỉnh nhà mạng MCC/MNC cho mọi ứng dụng (LSPosed &amp; LSPatch) — Geek Crimes Unit</string>
 
@@ -91,7 +91,7 @@
     <string name="guide_lspatch_body">1. Giữ ứng dụng này cài đặt để đồng bộ qua ContentProvider.\n2. Vá APK mục tiêu bằng LSPatch.\n3. Chọn khu vực tại đây và khởi động lại ứng dụng đã vá.</string>
 
     <string name="about_title">Giới thiệu &amp; Giấy phép</string>
-    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
     <string name="about_license">Giấy phép: Phi thương mại &amp; Loại trừ thực thể v1.0 (Cấm thương mại · Bắt buộc ghi nguồn · Loại trừ Anthropic &amp; Claude)</string>
     <string name="about_privacy">Quyền riêng tư: 100% ngoại tuyến · Không quyền Internet · Không theo dõi</string>
 </resources>

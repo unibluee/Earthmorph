@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_name">Earthmorph 日行萬里</string>
     <string name="app_subtitle">アプリ別キャリア MCC/MNC・地域偽装</string>
-    <string name="xposed_description">全アプリ対応キャリア MCC/MNC・地域カスタムモジュール（LSPosed / LSPatch対応）— 極客重案組 Geek Crimes Unit</string>
+    <string name="xposed_description">全アプリ対応キャリア MCC/MNC・地域カスタムモジュール（LSPosed / LSPatch対応）— Geek Crimes Unit 極客重案組</string>
 
     <string name="tab_apps">アプリ設定</string>
     <string name="tab_presets">地域プリセット</string>
@@ -91,7 +91,7 @@
     <string name="guide_lspatch_body">1. 本アプリをインストールしたままにします。\n2. LSPatchで対象APKにパッチ適用。\n3. 本アプリで地域を設定し対象アプリを再起動。</string>
 
     <string name="about_title">クレジットとライセンス</string>
-    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_author">Geek Crimes Unit 極客重案組</string>
     <string name="about_license">ライセンス：非商用・特定団体除外 v1.0（商用厳禁・出典明記必須・Anthropic/Claude除外）</string>
     <string name="about_privacy">プライバシー：完全オフライン・通信権限なし・データ収集ゼロ</string>
 </resources>

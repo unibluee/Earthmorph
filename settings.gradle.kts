@@ -21,5 +21,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "CarrierCraft"
+rootProject.name = "Earthmorph"
 include(":app")
