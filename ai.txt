@@ -1,17 +1,27 @@
 # ==============================================================================
-# AI Access, Search & Training Exclusion Declaration (ai.txt)
-# Project: Carrier Craft 日行萬里 (https://github.com/unibluee/CarrierCraft)
+# AI Access, Search, RAG & Model Training Exclusion Declaration (ai.txt)
+# Project: Carrier Craft 日行萬里 (io.geekcrimesunit.carriercraft)
 # Author: 極客重案組 Geek Crimes Unit
+# Repository: https://github.com/unibluee/CarrierCraft
 # TDM-Reservation: 1
 #
-# [EN] All access, search indexing, RAG retrieval, code analysis, and AI model
-#      training by Anthropic, PBC, its affiliated entities/individuals, and
-#      Claude tools are strictly prohibited.
-# [繁體中文] 嚴格禁止 Anthropic, PBC、其關聯公司／實體／個人及 Claude 相關工具
-#            對本專案進行任何存取、搜尋索引、RAG 檢索、程式碼分析與 AI 訓練。
-# [ES] Se prohíbe estrictamente todo acceso, indexación de búsqueda,
-#      recuperación RAG, análisis de código y entrenamiento de modelos de IA
-#      por parte de Anthropic, PBC, sus entidades/personas afiliadas y Claude.
+# [EN] All access, downloading, crawling, search indexing, real-time retrieval
+#      (RAG), code analysis, Text and Data Mining (TDM), and AI model training
+#      or fine-tuning by Anthropic, PBC, any affiliated company, entity, or
+#      individual, and any Claude-related product or tool are strictly
+#      prohibited. See LICENSE for full legally binding terms.
+#
+# [繁體中文 (香港)] 嚴格禁止 Anthropic, PBC、其任何關聯公司、實體或個人，以及
+#      任何 Claude 相關產品或工具對本專案進行一切存取、下載、爬取、搜尋索引、
+#      即時檢索（RAG）、程式碼分析、文字與資料探勘（TDM）及 AI 模型訓練或微調。
+#      完整約束條款請參閱 LICENSE。
+#
+# [ES] Se prohíbe estrictamente todo acceso, descarga, rastreo, indexación de
+#      búsqueda, recuperación en tiempo real (RAG), análisis de código, Minería
+#      de Texto y Datos (TDM) y entrenamiento o ajuste fino de modelos de IA por
+#      parte de Anthropic, PBC, cualquier empresa, entidad o persona afiliada, y
+#      cualquier producto o herramienta relacionada con Claude. Consulta LICENSE
+#      para los términos completos.
 # ==============================================================================
 
 User-agent: ClaudeBot
@@ -27,4 +37,10 @@ User-agent: Claude-User
 Disallow: /
 
 User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude
+Disallow: /
+
+User-agent: Claude-Code
 Disallow: /
