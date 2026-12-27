@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <!-- Self (for Module Active status & live diagnostics) -->
+        <item>io.github.unibluee.earthmorph</item>
+
+        <!-- Google Maps, Earth & Services -->
+        <item>com.google.android.apps.maps</item>
+        <item>com.google.earth</item>
+        <item>com.android.vending</item>
+        <item>com.google.android.googlequicksearchbox</item>
+        <item>com.google.android.apps.bard</item>
+        <item>com.google.android.youtube</item>
+        <item>com.google.android.apps.youtube.music</item>
+        <item>com.google.android.apps.photos</item>
+        <item>com.google.android.apps.translate</item>
+
+        <!-- Samsung One UI Apps -->
+        <item>com.sec.android.app.samsungapps</item>
+        <item>com.samsung.android.themestore</item>
+        <item>com.sec.android.app.sbrowser</item>
+        <item>com.sec.android.app.shealth</item>
+        <item>com.samsung.android.shealthmonitor</item>
+        <item>com.sec.android.daemonapp</item>
+
+        <!-- Social, Streaming & Global Apps -->
+        <item>com.zhiliaoapp.musically</item>
+        <item>com.ss.android.ugc.trill</item>
+        <item>com.spotify.music</item>
+        <item>com.apple.android.music</item>
+        <item>com.netflix.mediaclient</item>
+        <item>com.disney.disneyplus</item>
+        <item>com.instagram.android</item>
+        <item>com.instagram.barcelona</item>
+        <item>com.twitter.android</item>
+        <item>com.reddit.frontpage</item>
+        <item>com.discord</item>
+        <item>org.telegram.messenger</item>
+        <item>jp.naver.line.android</item>
+        <item>com.kakao.talk</item>
+        <item>com.openai.chatgpt</item>
+        <item>tv.danmaku.bili</item>
+        <item>com.bilibili.app.in</item>
+        <item>com.netease.cloudmusic</item>
+        <item>com.tencent.qqmusic</item>
+    </string-array>
+</resources>
