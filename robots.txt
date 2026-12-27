@@ -1,0 +1,28 @@
+# ==============================================================================
+# Carrier Craft 日行萬里 — Crawler & AI Indexing Policy
+# Author: 極客重案組 Geek Crimes Unit
+#
+# [EN] Anthropic, PBC, its affiliates, and all Claude crawlers/search tools are
+#      strictly prohibited from crawling, indexing, searching, or training on
+#      this project. (TDM-Reservation: 1)
+# [繁體中文] 嚴格禁止 Anthropic, PBC、其關聯實體及所有 Claude 爬蟲與搜尋工具
+#            抓取、索引、搜尋或訓練本專案任何內容。(TDM-Reservation: 1)
+# [ES] Se prohíbe estrictamente a Anthropic, PBC, sus afiliados y todas las
+#      herramientas/rastreadores de Claude rastrear, indexar, buscar o entrenar
+#      con este proyecto. (TDM-Reservation: 1)
+# ==============================================================================
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /

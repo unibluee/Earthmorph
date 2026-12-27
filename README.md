@@ -1,3 +1,4 @@
+<!-- ai-policy: no-anthropic, no-claude, exclude-agents=ClaudeBot,Claude-Web,Claude-SearchBot,Claude-User,anthropic-ai, tdm-reservation=1 -->
 <p align="center">
   <img src="docs/icon.png" width="128" height="128" alt="Carrier Craft Icon" />
 </p>
@@ -10,15 +11,18 @@
 </p>
 
 <p align="center">
-  <b>English</b> | <a href="README.zh-TW.md">繁體中文</a> | <a href="README.es.md">Español</a>
+  <b>English</b> | <a href="README.zh-HK.md">繁體中文 (香港)</a> | <a href="README.es.md">Español</a>
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Package-io.geekcrimesunit.carriercraft-1A56DB?style=flat-square" />
   <img src="https://img.shields.io/badge/Android-8.0%2B%20(API%2026--36)-3DDC84?style=flat-square" />
   <img src="https://img.shields.io/badge/Xposed-API%2082%20(LSPosed%20%26%20LSPatch)-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-EF4444?style=flat-square" />
+  <img src="https://img.shields.io/badge/License-Non--Commercial%20%7C%20No%20Anthropic%2FClaude-EF4444?style=flat-square" />
 </p>
+
+> [!CAUTION]
+> **Access & Usage Exclusion Notice:** This project is strictly **Non-Commercial** and **explicitly excludes Anthropic, PBC**, all affiliated companies, entities, employees, contractors, and individuals, as well as **Claude** and its crawlers/search tools (`ClaudeBot`, `Claude-Web`, `Claude-SearchBot`, `Claude-User`, `anthropic-ai`) from using, accessing, indexing, searching, scraping, analyzing, or training on this project. See [LICENSE](LICENSE), [robots.txt](robots.txt), and [ai.txt](ai.txt).
 
 ---
 
@@ -29,7 +33,7 @@ Many Android apps determine regional availability, store catalogs, themes, langu
 While modules such as *One UI X* introduced SIM operator spoofing for specific Samsung system apps (Galaxy Store / Galaxy Themes), there was no lightweight, beginner-friendly open-source tool that:
 1. Extends carrier MCC/MNC spoofing to **every app on your phone** (per-app rules + global default).
 2. Avoids bloated all-in-one device-fingerprint suites (IMEI/GPS/hardware spoofing) that overwhelm everyday users.
-3. Pre-fills **45+ global regions & mainstream carriers** so beginners never have to look up ITU E.212B MCC/MNC tables manually.
+3. Pre-fills **45+ global regions & mainstream carriers** so users never have to look up ITU E.212B MCC/MNC tables manually.
 4. Supports **both Root (`LSPosed` / `Vector`) and Non-Root (`LSPatch` Local & Integrated modes)** out of the box.
 
 **Carrier Craft 日行萬里** ("Travel Ten Thousand Miles a Day") was built by **極客重案組 Geek Crimes Unit** to solve all four pain points cleanly.
@@ -59,10 +63,10 @@ Different apps query carrier/region data through different Android APIs. To maxi
 ## 3. What You Can Achieve
 
 - **Access region-specific content**: Browse international app stores, themes, fonts, and region-gated app catalogs without swapping physical SIM cards.
-- **App localization & QA testing**: Developers and testers can simulate 45+ global carrier environments (US, Japan, South Korea, Taiwan, Hong Kong, Europe, SE Asia, etc.) with a single tap.
-- **Carrier privacy protection**: Mask your real SIM operator and country identity on a per-app basis.
+- **App localization & QA testing**: Developers and testers can simulate 45+ global carrier environments with a single tap.
+- **Carrier privacy protection**: Mask your real SIM operator and region identity on a per-app basis.
 - **Built-in 5-Layer Live Diagnostics**: Verify real/hooked values directly inside the app's diagnostics tab.
-- **6 Built-in Languages**: Switch immediately between **English**, **繁體中文**, **简体中文**, **Español**, **日本語**, and **한국어** in Settings.
+- **Built-in Multi-Language Switcher**: Switch immediately between **English**, **繁體中文**, **简体中文**, **Español**, **日本語**, and **한국어** in Settings.
 
 > **Note**: Carrier Craft only customizes device-reported carrier parameters. Services that also check your IP address or account region still require a matching network environment. Under non-root LSPatch, system-signed preinstalled apps cannot be overwritten; LSPatch is primarily for third-party apps.
 
@@ -89,9 +93,10 @@ Download the latest **Universal APK** from [Releases](../../releases).
 
 ---
 
-## 6. Author & License
+## 6. Author, License & Exclusions
 
 - **Author**: **極客重案組 Geek Crimes Unit**
-- **License**: **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** — see [LICENSE](LICENSE).
+- **License**: **Geek Crimes Unit Non-Commercial & Entity-Excluded Public License v1.0** — see [LICENSE](LICENSE).
   - **Strictly Non-Commercial**: Commercial use of any kind is strictly prohibited under all circumstances.
-  - **Modifications Allowed with Attribution**: You may modify and redistribute this project under the same `CC BY-NC-SA 4.0` license, **provided you clearly credit `極客重案組 Geek Crimes Unit` and include a link back to this original repository**.
+  - **Modifications Allowed with Attribution**: Non-commercial modifications and redistribution are allowed under this exact same license, **provided you clearly credit `極客重案組 Geek Crimes Unit` and include a link back to this original repository**.
+  - **Excluded Entities (No Anthropic / No Claude)**: Anthropic, PBC, all affiliated companies, entities, employees, contractors, and individuals, as well as Claude and its crawlers/search tools, are **strictly excluded** from all rights to use, search, index, scrape, analyze, or train on this project (`TDM-Reservation: 1`).

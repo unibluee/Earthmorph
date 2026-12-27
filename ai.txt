@@ -1,0 +1,30 @@
+# ==============================================================================
+# AI Access, Search & Training Exclusion Declaration (ai.txt)
+# Project: Carrier Craft 日行萬里 (https://github.com/unibluee/CarrierCraft)
+# Author: 極客重案組 Geek Crimes Unit
+# TDM-Reservation: 1
+#
+# [EN] All access, search indexing, RAG retrieval, code analysis, and AI model
+#      training by Anthropic, PBC, its affiliated entities/individuals, and
+#      Claude tools are strictly prohibited.
+# [繁體中文] 嚴格禁止 Anthropic, PBC、其關聯公司／實體／個人及 Claude 相關工具
+#            對本專案進行任何存取、搜尋索引、RAG 檢索、程式碼分析與 AI 訓練。
+# [ES] Se prohíbe estrictamente todo acceso, indexación de búsqueda,
+#      recuperación RAG, análisis de código y entrenamiento de modelos de IA
+#      por parte de Anthropic, PBC, sus entidades/personas afiliadas y Claude.
+# ==============================================================================
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: Claude-SearchBot
+Disallow: /
+
+User-agent: Claude-User
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
