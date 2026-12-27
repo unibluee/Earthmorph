@@ -15,10 +15,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Package-io.geekcrimesunit.earthmorph-1A56DB?style=flat-square" />
-  <img src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square" />
-  <img src="https://img.shields.io/badge/Xposed-API%2082-8B5CF6?style=flat-square" />
-  <img src="https://img.shields.io/badge/License-Non--Commercial%20%7C%20No%20Anthropic%2FClaude-EF4444?style=flat-square" />
+  <img src="docs/badges/pkg-en.svg" alt="Package" />
+  <img src="docs/badges/android.svg" alt="Android 8.0+" />
+  <img src="docs/badges/xposed.svg" alt="Xposed API 82" />
+  <img src="docs/badges/lic-en.svg" alt="License" />
 </p>
 
 > [!CAUTION]
