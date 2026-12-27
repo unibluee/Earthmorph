@@ -1,4 +1,4 @@
-package io.geekcrimesunit.earthmorph.ui.components
+package io.github.unibluee.earthmorph.ui.components
 
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.clickable
@@ -49,12 +49,12 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import io.geekcrimesunit.earthmorph.R
-import io.geekcrimesunit.earthmorph.data.CarrierPresets
-import io.geekcrimesunit.earthmorph.data.LocaleHelper
-import io.geekcrimesunit.earthmorph.model.AppSpoofConfig
-import io.geekcrimesunit.earthmorph.model.CarrierPreset
-import io.geekcrimesunit.earthmorph.model.RegionGroup
+import io.github.unibluee.earthmorph.R
+import io.github.unibluee.earthmorph.data.CarrierPresets
+import io.github.unibluee.earthmorph.data.LocaleHelper
+import io.github.unibluee.earthmorph.model.AppSpoofConfig
+import io.github.unibluee.earthmorph.model.CarrierPreset
+import io.github.unibluee.earthmorph.model.RegionGroup
 import java.util.Locale
 
 @OptIn(ExperimentalMaterial3Api::class)

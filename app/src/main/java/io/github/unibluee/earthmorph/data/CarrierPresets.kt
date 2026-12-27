@@ -1,7 +1,7 @@
-package io.geekcrimesunit.earthmorph.data
+package io.github.unibluee.earthmorph.data
 
-import io.geekcrimesunit.earthmorph.model.CarrierPreset
-import io.geekcrimesunit.earthmorph.model.RegionGroup
+import io.github.unibluee.earthmorph.model.CarrierPreset
+import io.github.unibluee.earthmorph.model.RegionGroup
 
 object CarrierPresets {
     val all: List<CarrierPreset> = listOf(

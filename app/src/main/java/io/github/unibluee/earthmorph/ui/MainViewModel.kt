@@ -1,4 +1,4 @@
-package io.geekcrimesunit.earthmorph.ui
+package io.github.unibluee.earthmorph.ui
 
 import android.annotation.SuppressLint
 import android.app.Application
@@ -13,10 +13,10 @@ import androidx.compose.ui.graphics.asImageBitmap
 import androidx.core.graphics.drawable.toBitmap
 import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
-import io.geekcrimesunit.earthmorph.R
-import io.geekcrimesunit.earthmorph.data.ConfigRepository
-import io.geekcrimesunit.earthmorph.model.AppSpoofConfig
-import io.geekcrimesunit.earthmorph.model.SpoofStoreData
+import io.github.unibluee.earthmorph.R
+import io.github.unibluee.earthmorph.data.ConfigRepository
+import io.github.unibluee.earthmorph.model.AppSpoofConfig
+import io.github.unibluee.earthmorph.model.SpoofStoreData
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

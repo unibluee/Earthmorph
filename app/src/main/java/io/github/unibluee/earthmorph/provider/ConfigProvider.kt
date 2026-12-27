@@ -1,11 +1,11 @@
-package io.geekcrimesunit.earthmorph.provider
+package io.github.unibluee.earthmorph.provider
 
 import android.content.ContentProvider
 import android.content.ContentValues
 import android.database.Cursor
 import android.database.MatrixCursor
 import android.net.Uri
-import io.geekcrimesunit.earthmorph.data.ConfigRepository
+import io.github.unibluee.earthmorph.data.ConfigRepository
 
 /**
  * Read-only exported ContentProvider enabling non-root LSPatch (Local & Integrated modes)

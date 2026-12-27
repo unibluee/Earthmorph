@@ -1,4 +1,4 @@
-package io.geekcrimesunit.earthmorph
+package io.github.unibluee.earthmorph
 
 import android.content.Context
 import android.os.Bundle
@@ -6,11 +6,11 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.lifecycle.viewmodel.compose.viewModel
-import io.geekcrimesunit.earthmorph.data.ConfigRepository
-import io.geekcrimesunit.earthmorph.data.LocaleHelper
-import io.geekcrimesunit.earthmorph.ui.MainScreen
-import io.geekcrimesunit.earthmorph.ui.MainViewModel
-import io.geekcrimesunit.earthmorph.ui.theme.EarthmorphTheme
+import io.github.unibluee.earthmorph.data.ConfigRepository
+import io.github.unibluee.earthmorph.data.LocaleHelper
+import io.github.unibluee.earthmorph.ui.MainScreen
+import io.github.unibluee.earthmorph.ui.MainViewModel
+import io.github.unibluee.earthmorph.ui.theme.EarthmorphTheme
 
 class MainActivity : ComponentActivity() {
 

@@ -1,4 +1,4 @@
-package io.geekcrimesunit.earthmorph.ui
+package io.github.unibluee.earthmorph.ui
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -72,18 +72,18 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import io.geekcrimesunit.earthmorph.BuildConfig
-import io.geekcrimesunit.earthmorph.R
-import io.geekcrimesunit.earthmorph.data.CarrierPresets
-import io.geekcrimesunit.earthmorph.data.ConfigRepository
-import io.geekcrimesunit.earthmorph.data.LocaleHelper
-import io.geekcrimesunit.earthmorph.model.AppSpoofConfig
-import io.geekcrimesunit.earthmorph.model.CarrierPreset
-import io.geekcrimesunit.earthmorph.model.RegionGroup
-import io.geekcrimesunit.earthmorph.model.SpoofStoreData
-import io.geekcrimesunit.earthmorph.ui.components.AppConfigBottomSheet
-import io.geekcrimesunit.earthmorph.ui.components.PresetSelectableRow
-import io.geekcrimesunit.earthmorph.xposed.ModuleStatus
+import io.github.unibluee.earthmorph.BuildConfig
+import io.github.unibluee.earthmorph.R
+import io.github.unibluee.earthmorph.data.CarrierPresets
+import io.github.unibluee.earthmorph.data.ConfigRepository
+import io.github.unibluee.earthmorph.data.LocaleHelper
+import io.github.unibluee.earthmorph.model.AppSpoofConfig
+import io.github.unibluee.earthmorph.model.CarrierPreset
+import io.github.unibluee.earthmorph.model.RegionGroup
+import io.github.unibluee.earthmorph.model.SpoofStoreData
+import io.github.unibluee.earthmorph.ui.components.AppConfigBottomSheet
+import io.github.unibluee.earthmorph.ui.components.PresetSelectableRow
+import io.github.unibluee.earthmorph.xposed.ModuleStatus
 import kotlinx.coroutines.launch
 import java.util.Locale
 

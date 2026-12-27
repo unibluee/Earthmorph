@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="222" height="20" role="img" aria-label="包名: io.geekcrimesunit.earthmorph">
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="20" role="img" aria-label="包名: io.github.unibluee.earthmorph">
   <g shape-rendering="crispEdges">
     <rect width="38" height="20" fill="#555"/>
-    <rect x="38" width="184" height="20" fill="#1A56DB"/>
+    <rect x="38" width="200" height="20" fill="#1A56DB"/>
   </g>
   <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
     <text x="19" y="14">包名</text>
-    <text x="130" y="14">io.geekcrimesunit.earthmorph</text>
+    <text x="138" y="14">io.github.unibluee.earthmorph</text>
   </g>
 </svg>

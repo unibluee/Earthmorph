@@ -46,7 +46,7 @@
         <!-- Read-only ContentProvider for LSPatch (Local & Integrated non-root modes) -->
         <provider
             android:name=".provider.ConfigProvider"
-            android:authorities="io.geekcrimesunit.earthmorph.provider"
+            android:authorities="io.github.unibluee.earthmorph.provider"
             android:exported="true"
             tools:ignore="ExportedContentProvider" />
     </application>

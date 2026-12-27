@@ -13,15 +13,15 @@ val keystoreProps = Properties().apply {
 }
 
 android {
-    namespace = "io.geekcrimesunit.earthmorph"
+    namespace = "io.github.unibluee.earthmorph"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "io.geekcrimesunit.earthmorph"
+        applicationId = "io.github.unibluee.earthmorph"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 14
+        versionName = "1.4"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

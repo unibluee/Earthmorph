@@ -1,17 +1,17 @@
-package io.geekcrimesunit.earthmorph.data
+package io.github.unibluee.earthmorph.data
 
 import android.annotation.SuppressLint
 import android.content.Context
 import android.content.SharedPreferences
-import io.geekcrimesunit.earthmorph.model.AppSpoofConfig
-import io.geekcrimesunit.earthmorph.model.SpoofStoreData
+import io.github.unibluee.earthmorph.model.AppSpoofConfig
+import io.github.unibluee.earthmorph.model.SpoofStoreData
 
 object ConfigRepository {
-    const val MODULE_PACKAGE = "io.geekcrimesunit.earthmorph"
+    const val MODULE_PACKAGE = "io.github.unibluee.earthmorph"
     const val PREFS_NAME = "earthmorph_prefs"
     const val KEY_STORE_JSON = "spoof_store_json"
     const val KEY_LANGUAGE_TAG = "app_language_tag"
-    const val PROVIDER_AUTHORITY = "io.geekcrimesunit.earthmorph.provider"
+    const val PROVIDER_AUTHORITY = "io.github.unibluee.earthmorph.provider"
 
     @SuppressLint("WorldReadableFiles")
     @Suppress("DEPRECATION")

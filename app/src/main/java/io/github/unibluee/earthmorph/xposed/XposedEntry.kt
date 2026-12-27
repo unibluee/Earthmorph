@@ -1,4 +1,4 @@
-package io.geekcrimesunit.earthmorph.xposed
+package io.github.unibluee.earthmorph.xposed
 
 import android.app.Application
 import android.content.Context
@@ -10,10 +10,10 @@ import de.robv.android.xposed.XSharedPreferences
 import de.robv.android.xposed.XposedBridge
 import de.robv.android.xposed.XposedHelpers
 import de.robv.android.xposed.callbacks.XC_LoadPackage
-import io.geekcrimesunit.earthmorph.data.ConfigRepository
-import io.geekcrimesunit.earthmorph.model.AppSpoofConfig
-import io.geekcrimesunit.earthmorph.model.SpoofStoreData
-import io.geekcrimesunit.earthmorph.provider.ConfigProvider
+import io.github.unibluee.earthmorph.data.ConfigRepository
+import io.github.unibluee.earthmorph.model.AppSpoofConfig
+import io.github.unibluee.earthmorph.model.SpoofStoreData
+import io.github.unibluee.earthmorph.provider.ConfigProvider
 
 class XposedEntry : IXposedHookLoadPackage {
 
@@ -57,7 +57,7 @@ class XposedEntry : IXposedHookLoadPackage {
     private fun hookSelfStatus(classLoader: ClassLoader) {
         runCatching {
             val statusClass = XposedHelpers.findClass(
-                "io.geekcrimesunit.earthmorph.xposed.ModuleStatus",
+                "io.github.unibluee.earthmorph.xposed.ModuleStatus",
                 classLoader
             )
             XposedHelpers.findAndHookMethod(

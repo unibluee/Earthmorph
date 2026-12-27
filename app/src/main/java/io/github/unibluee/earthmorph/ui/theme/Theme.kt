@@ -1,4 +1,4 @@
-package io.geekcrimesunit.earthmorph.ui.theme
+package io.github.unibluee.earthmorph.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

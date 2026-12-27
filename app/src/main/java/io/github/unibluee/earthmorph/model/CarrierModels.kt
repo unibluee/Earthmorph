@@ -1,7 +1,7 @@
-package io.geekcrimesunit.earthmorph.model
+package io.github.unibluee.earthmorph.model
 
 import androidx.annotation.StringRes
-import io.geekcrimesunit.earthmorph.R
+import io.github.unibluee.earthmorph.R
 import org.json.JSONObject
 import java.util.Locale
 

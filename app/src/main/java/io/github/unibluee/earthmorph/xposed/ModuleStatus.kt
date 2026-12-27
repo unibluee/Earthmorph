@@ -1,4 +1,4 @@
-package io.geekcrimesunit.earthmorph.xposed
+package io.github.unibluee.earthmorph.xposed
 
 object ModuleStatus {
     fun isModuleActive(): Boolean = false
