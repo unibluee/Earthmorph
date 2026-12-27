@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Carrier Craft 日行萬里</string>
-    <string name="app_subtitle">アプリ別キャリア MCC/MNC・地域偽装モジュール</string>
-    <string name="xposed_description">全アプリ対応キャリア MCC/MNC・地域カスタムモジュール（LSPosed / 非Root LSPatch対応）— 極客重案組 Geek Crimes Unit</string>
+    <string name="app_subtitle">アプリ別キャリア MCC/MNC・地域偽装</string>
+    <string name="xposed_description">全アプリ対応キャリア MCC/MNC・地域カスタムモジュール（LSPosed / LSPatch対応）— 極客重案組 Geek Crimes Unit</string>
 
     <string name="tab_apps">アプリ設定</string>
     <string name="tab_presets">地域プリセット</string>
@@ -11,8 +11,9 @@
     <string name="refresh">更新</string>
     <string name="save_apply">保存して適用</string>
     <string name="clear_rule">ルール削除</string>
+    <string name="close">閉じる</string>
     <string name="search_apps_hint">アプリ名またはパッケージ名を検索...</string>
-    <string name="search_presets_hint">国名、キャリア、MCC+MNC、ISOで検索...</string>
+    <string name="search_presets_hint">地域、キャリア、MCC+MNC、ISOで検索...</string>
     <string name="filter_configured">設定済み (%1$d)</string>
     <string name="filter_show_system">システムアプリを表示</string>
     <string name="selected">選択済み</string>
@@ -30,7 +31,7 @@
     <string name="global_sheet_subtitle">個別設定のないすべての対象アプリに適用されます</string>
     <string name="badge_disabled">無効（グローバル上書き）</string>
     <string name="badge_follow_global">グローバル設定に従う</string>
-    <string name="presets_tip">地域をタップするとグローバル既定値に設定されます（全5層に対応）</string>
+    <string name="presets_tip">地域をタップするとグローバル既定値に設定されます（全5層対応）</string>
 
     <string name="custom_carrier_prefix">カスタムキャリア · %1$s</string>
     <string name="quick_pick_region">ワンタップで地域・キャリアを選択</string>
@@ -39,7 +40,7 @@
     <string name="label_mnc">MNC (2〜3桁)</string>
     <string name="label_iso">ISOコード</string>
     <string name="label_operator_name">キャリア名</string>
-    <string name="hook_layers_hint">偽装レイヤー（互換性のため既定で全ON）</string>
+    <string name="hook_layers_hint">偽装レイヤー（既定で全ON）</string>
     <string name="hook_sim_title">SIMカード情報</string>
     <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
     <string name="hook_network_title">モバイルネットワーク情報</string>
@@ -51,7 +52,7 @@
     <string name="hook_sysprop_title">システムプロパティ</string>
     <string name="hook_sysprop_desc">SystemProperties gsm.sim.operator.* / gsm.operator.*</string>
 
-    <string name="snack_global_enabled">グローバル既定地域を有効にしました。対象アプリを再起動してください。</string>
+    <string name="snack_global_enabled">グローバル既定地域を有効にしました。</string>
     <string name="snack_global_disabled">グローバル既定地域を無効にしました。</string>
     <string name="snack_global_set">グローバル既定を %1$s に設定しました。</string>
     <string name="snack_app_saved">%1$s の設定を保存しました。アプリを再起動してください。</string>
@@ -63,9 +64,18 @@
     <string name="status_framework">フレームワーク：%1$s</string>
     <string name="status_not_active_value">無効</string>
 
-    <string name="settings_language_title">言語設定 / Language</string>
-    <string name="settings_language_subtitle">アプリの表示言語を即座に切り替え</string>
+    <string name="settings_language_title">言語設定</string>
+    <string name="settings_language_subtitle">タップして言語リストを開く</string>
     <string name="lang_system">システムに従う</string>
+
+    <string name="settings_appearance_title">外観とUIスタイル</string>
+    <string name="settings_ui_style">UIスタイル</string>
+    <string name="style_material">Material UI</string>
+    <string name="style_miuix">MIUIX</string>
+    <string name="style_liquid_glass">リキッドグラス</string>
+    <string name="settings_color_source">テーマカラー</string>
+    <string name="color_dynamic">システム動的カラー (Monet)</string>
+    <string name="color_preset">プリセットカラー</string>
 
     <string name="diag_title">環境リアルタイム診断（5層 API）</string>
     <string name="diag_empty">(空)</string>
@@ -74,14 +84,14 @@
     <string name="diag_unreadable">(読取不可)</string>
     <string name="diag_slot">スロット %1$d</string>
 
-    <string name="guide_title">使い方ガイド（Root / 非Root対応）</string>
-    <string name="guide_root_title">方法1：Root環境（LSPosed / Vector）</string>
-    <string name="guide_root_body">1. LSPosedマネージャーで本モジュールを有効にし、対象アプリを選択します。\n2. 本アプリの「アプリ設定」で希望の地域を選びます。\n3. 対象アプリを強制停止して再起動すると反映されます。</string>
-    <string name="guide_lspatch_title">方法2：非Root環境（LSPatch ローカル / 統合モード）</string>
-    <string name="guide_lspatch_body">1. 設定同期用ContentProviderのため、本アプリをインストールしたままにします。\n2. LSPatchで対象APKにパッチを適用します（ローカルまたは統合モード）。\n3. 本アプリでグローバル既定地域または個別地域を設定し、対象アプリを再起動します。</string>
+    <string name="guide_title">使い方ガイド（Root / 非Root）</string>
+    <string name="guide_root_title">方法1：Root（LSPosed / Vector）</string>
+    <string name="guide_root_body">1. LSPosedで本モジュールを有効にし対象アプリを選択。\n2. アプリ設定で地域を選択。\n3. 対象アプリを再起動。</string>
+    <string name="guide_lspatch_title">方法2：非Root（LSPatch ローカル / 統合）</string>
+    <string name="guide_lspatch_body">1. 本アプリをインストールしたままにします。\n2. LSPatchで対象APKにパッチ適用。\n3. 本アプリで地域を設定し対象アプリを再起動。</string>
 
     <string name="about_title">クレジットとライセンス</string>
     <string name="about_author">極客重案組 Geek Crimes Unit</string>
-    <string name="about_license">ライセンス：CC BY-NC-SA 4.0（商用利用厳禁・改変時は出典明記必須）</string>
+    <string name="about_license">ライセンス：非商用・特定団体除外 v1.0（商用厳禁・出典明記必須・Anthropic/Claude除外）</string>
     <string name="about_privacy">プライバシー：完全オフライン・通信権限なし・データ収集ゼロ</string>
 </resources>

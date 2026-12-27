@@ -26,6 +26,12 @@
         <meta-data
             android:name="xposedsharedprefs"
             android:value="true" />
+        <meta-data
+            android:name="xposedhomepage"
+            android:value="https://github.com/unibluee/CarrierCraft" />
+        <meta-data
+            android:name="xposedsource"
+            android:value="https://github.com/unibluee/CarrierCraft" />
 
         <activity
             android:name=".MainActivity"

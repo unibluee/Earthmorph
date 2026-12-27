@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_subtitle">App-spezifische MCC/MNC- &amp; Regionsanpassung</string>
+    <string name="xposed_description">Universelles MCC/MNC- &amp; Regionsmodul pro App (LSPosed &amp; LSPatch) — Geek Crimes Unit</string>
+
+    <string name="tab_apps">Apps</string>
+    <string name="tab_presets">Regionen</string>
+    <string name="tab_settings">Status &amp; Optionen</string>
+
+    <string name="refresh">Aktualisieren</string>
+    <string name="save_apply">Speichern</string>
+    <string name="clear_rule">Löschen</string>
+    <string name="close">Schließen</string>
+    <string name="search_apps_hint">App oder Paketname suchen...</string>
+    <string name="search_presets_hint">Region, Anbieter, MCC+MNC oder ISO suchen...</string>
+    <string name="filter_configured">Konfiguriert (%1$d)</string>
+    <string name="filter_show_system">System-Apps anzeigen</string>
+    <string name="selected">Ausgewählt</string>
+
+    <string name="group_all">Alle</string>
+    <string name="group_east_asia">Ostasien</string>
+    <string name="group_north_america">Nordamerika</string>
+    <string name="group_europe">Europa</string>
+    <string name="group_sea_south_asia">SO- &amp; Südasien</string>
+    <string name="group_oceania_sa">Ozeanien &amp; Südamerika</string>
+
+    <string name="global_card_title">Globale Standardregion (Empfohlen für LSPatch)</string>
+    <string name="global_card_empty">Tippen, um Standardregion zu wählen</string>
+    <string name="global_sheet_title">Globale Standardregion</string>
+    <string name="global_sheet_subtitle">Gilt für alle Apps ohne Einzelregel</string>
+    <string name="badge_disabled">Deaktiviert</string>
+    <string name="badge_follow_global">Folgt globaler Region</string>
+    <string name="presets_tip">Tippe auf eine Region als globalen Standard (5 Ebenen)</string>
+
+    <string name="custom_carrier_prefix">Eigener Anbieter · %1$s</string>
+    <string name="quick_pick_region">Schnellauswahl für Region &amp; Anbieter</string>
+    <string name="advanced_settings_title">Erweitert: Manuelle Werte &amp; 5 Hook-Ebenen</string>
+    <string name="label_mcc">MCC (3 Ziffern)</string>
+    <string name="label_mnc">MNC (2–3 Ziffern)</string>
+    <string name="label_iso">ISO-Code</string>
+    <string name="label_operator_name">Anbietername</string>
+    <string name="hook_layers_hint">Hook-Ebenen (Standardmäßig alle aktiv)</string>
+    <string name="hook_sim_title">SIM-Karteninfos</string>
+    <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
+    <string name="hook_network_title">Mobilfunknetz-Infos</string>
+    <string name="hook_network_desc">TelephonyManager.getNetworkOperator / CountryIso / Name</string>
+    <string name="hook_sub_title">Dual-SIM / Abonnement</string>
+    <string name="hook_sub_desc">SubscriptionInfo MCC / MNC / CountryIso / CarrierName</string>
+    <string name="hook_config_title">System-Ressourcenkonfiguration</string>
+    <string name="hook_config_desc">mcc / mnc in Resources.getConfiguration()</string>
+    <string name="hook_sysprop_title">Systemeigenschaften</string>
+    <string name="hook_sysprop_desc">SystemProperties gsm.sim.operator.* / gsm.operator.*</string>
+
+    <string name="snack_global_enabled">Globale Region aktiviert.</string>
+    <string name="snack_global_disabled">Globale Region deaktiviert.</string>
+    <string name="snack_global_set">Globale Region auf %1$s gesetzt.</string>
+    <string name="snack_app_saved">Regel für %1$s gespeichert. App neu starten.</string>
+    <string name="snack_app_cleared">Regel für %1$s entfernt.</string>
+    <string name="snack_global_updated">Globale Region aktualisiert.</string>
+
+    <string name="status_active">Modul aktiv</string>
+    <string name="status_inactive">Nicht selbst injiziert (Normal bei reinem LSPatch)</string>
+    <string name="status_framework">Framework: %1$s</string>
+    <string name="status_not_active_value">Inaktiv</string>
+
+    <string name="settings_language_title">Sprache</string>
+    <string name="settings_language_subtitle">Tippen für Sprachauswahl</string>
+    <string name="lang_system">Systemstandard</string>
+
+    <string name="settings_appearance_title">Design &amp; Oberfläche</string>
+    <string name="settings_ui_style">UI-Stil</string>
+    <string name="style_material">Material UI</string>
+    <string name="style_miuix">MIUIX</string>
+    <string name="style_liquid_glass">Liquid Glass</string>
+    <string name="settings_color_source">Akzentfarbe</string>
+    <string name="color_dynamic">Systemfarbe (Monet)</string>
+    <string name="color_preset">Voreingestellte Farben</string>
+
+    <string name="diag_title">Live-Diagnose (5 API-Ebenen)</string>
+    <string name="diag_empty">(Leer)</string>
+    <string name="diag_no_perm">Keine Berechtigung oder keine aktive SIM</string>
+    <string name="diag_perm_needed">Benötigt READ_PHONE_STATE oder OS-Beschränkung</string>
+    <string name="diag_unreadable">(Nicht lesbar)</string>
+    <string name="diag_slot">Slot %1$d</string>
+
+    <string name="guide_title">Anleitung (Root &amp; Ohne Root)</string>
+    <string name="guide_root_title">Methode 1: Root (LSPosed / Vector)</string>
+    <string name="guide_root_body">1. Modul in LSPosed aktivieren und Ziel-Apps auswählen.\n2. Region unter Apps wählen.\n3. Ziel-App neu starten.</string>
+    <string name="guide_lspatch_title">Methode 2: Ohne Root (LSPatch Lokal / Integriert)</string>
+    <string name="guide_lspatch_body">1. Diese App für ContentProvider-Sync installiert lassen.\n2. Ziel-APK mit LSPatch patchen.\n3. Region hier festlegen und gepatchte App neu starten.</string>
+
+    <string name="about_title">Über &amp; Lizenz</string>
+    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_license">Lizenz: Nicht-Kommerziell &amp; Ausschlussklausel v1.0 (Keine kommerzielle Nutzung · Namensnennung · Schließt Anthropic &amp; Claude aus)</string>
+    <string name="about_privacy">Datenschutz: 100% offline · Keine Internetberechtigung · Null Tracking</string>
+</resources>

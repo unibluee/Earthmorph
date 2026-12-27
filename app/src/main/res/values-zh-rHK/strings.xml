@@ -11,8 +11,9 @@
     <string name="refresh">刷新</string>
     <string name="save_apply">儲存並套用</string>
     <string name="clear_rule">清除規則</string>
+    <string name="close">關閉</string>
     <string name="search_apps_hint">搜尋應用名稱或包名...</string>
-    <string name="search_presets_hint">搜尋國家、運營商、MCC+MNC 或 ISO...</string>
+    <string name="search_presets_hint">搜尋地區、運營商、MCC+MNC 或 ISO...</string>
     <string name="filter_configured">僅已設定 (%1$d)</string>
     <string name="filter_show_system">顯示系統應用</string>
     <string name="selected">已選擇</string>
@@ -37,8 +38,8 @@
     <string name="advanced_settings_title">進階設定：手動參數與 5 層 Hook 開關</string>
     <string name="label_mcc">MCC (3位)</string>
     <string name="label_mnc">MNC (2~3位)</string>
-    <string name="label_iso">ISO 國家碼</string>
-    <string name="label_operator_name">運營商名稱 (Operator Name)</string>
+    <string name="label_iso">ISO 地區碼</string>
+    <string name="label_operator_name">運營商名稱</string>
     <string name="hook_layers_hint">偽裝層級開關（預設全部開啟以達最佳相容性）</string>
     <string name="hook_sim_title">SIM 卡資訊</string>
     <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
@@ -63,9 +64,18 @@
     <string name="status_framework">框架狀態：%1$s</string>
     <string name="status_not_active_value">未啟用</string>
 
-    <string name="settings_language_title">語言設定 / Language</string>
-    <string name="settings_language_subtitle">即時切換介面顯示語言</string>
+    <string name="settings_language_title">語言設定</string>
+    <string name="settings_language_subtitle">點擊彈出語言選單即時切換</string>
     <string name="lang_system">跟隨系統</string>
+
+    <string name="settings_appearance_title">外觀與介面風格</string>
+    <string name="settings_ui_style">介面風格</string>
+    <string name="style_material">Material UI</string>
+    <string name="style_miuix">MIUIX</string>
+    <string name="style_liquid_glass">液態玻璃</string>
+    <string name="settings_color_source">主題配色</string>
+    <string name="color_dynamic">系統取色 (Monet)</string>
+    <string name="color_preset">預設顏色</string>
 
     <string name="diag_title">目前環境即時檢測（5 層 API）</string>
     <string name="diag_empty">(空)</string>
@@ -75,13 +85,13 @@
     <string name="diag_slot">卡槽 %1$d</string>
 
     <string name="guide_title">使用指南（支援 Root 與免 Root）</string>
-    <string name="guide_root_title">方式一：Root 用戶（LSPosed / Vector）</string>
-    <string name="guide_root_body">1. 在 LSPosed 管理器中啟用 Carrier Craft 日行萬里，並勾選你想偽裝的目標應用（可勾選本應用以測試）。\n2. 回到本應用「應用設定」中選擇目標應用，點選想要的國家/運營商即可。\n3. 強制停止並重啟目標應用即可生效。</string>
-    <string name="guide_lspatch_title">方式二：免 Root 用戶（LSPatch 本地模式 / 集成模式）</string>
-    <string name="guide_lspatch_body">1. 保持本應用安裝在手機上，透過內建 ContentProvider 為目標應用即時同步設定。\n2. 使用 LSPatch 對目標第三方 App 進行修補：\n   • 本地模式：修補目標 App 後，在 LSPatch 管理器中為該 App 勾選本模組。\n   • 集成模式：修補時直接嵌入本模組的 APK。\n3. 在本應用中開啟「全域預設地區」或為該 App 單獨設定地區，重啟目標 App 即刻生效！</string>
+    <string name="guide_root_title">方式一：Root（LSPosed / Vector）</string>
+    <string name="guide_root_body">1. 在 LSPosed 管理器啟用本模組並勾選目標應用。\n2. 在「應用設定」選擇目標地區。\n3. 強制停止並重啟目標應用生效。</string>
+    <string name="guide_lspatch_title">方式二：免 Root（LSPatch 本地 / 集成模式）</string>
+    <string name="guide_lspatch_body">1. 保持本應用安裝於手機以透過 ContentProvider 同步。\n2. 使用 LSPatch 修補目標第三方 APK（本地或集成模式）。\n3. 設定全域或單獨地區後重啟修補後的應用。</string>
 
-    <string name="about_title">關於與署名</string>
+    <string name="about_title">關於與授權協議</string>
     <string name="about_author">極客重案組 Geek Crimes Unit</string>
-    <string name="about_license">開源協議：CC BY-NC-SA 4.0（嚴格禁止商用 · 允許二改但須標注來源署名）</string>
+    <string name="about_license">協議：極客重案組非商業暨排除特定實體協議 v1.0（嚴禁商用 · 二改須署名 · 排除 Anthropic 及 Claude）</string>
     <string name="about_privacy">隱私保證：100% 離線運行 · 無網路權限 · 零數據收集</string>
 </resources>

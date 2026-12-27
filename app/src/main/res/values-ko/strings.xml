@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Carrier Craft 日行萬里</string>
     <string name="app_subtitle">앱별 통신사 MCC/MNC 및 지역 스푸핑</string>
-    <string name="xposed_description">모든 앱 지원 통신사 MCC/MNC 및 지역 커스텀 모듈 (LSPosed &amp; 비루팅 LSPatch 지원) — 極客重案組 Geek Crimes Unit</string>
+    <string name="xposed_description">모든 앱 지원 통신사 MCC/MNC 및 지역 커스텀 모듈 (LSPosed &amp; LSPatch) — 極客重案組 Geek Crimes Unit</string>
 
     <string name="tab_apps">앱 설정</string>
     <string name="tab_presets">지역 프리셋</string>
@@ -11,8 +11,9 @@
     <string name="refresh">새로고침</string>
     <string name="save_apply">저장 및 적용</string>
     <string name="clear_rule">규칙 삭제</string>
+    <string name="close">닫기</string>
     <string name="search_apps_hint">앱 이름 또는 패키지명 검색...</string>
-    <string name="search_presets_hint">국가, 통신사, MCC+MNC 또는 ISO 검색...</string>
+    <string name="search_presets_hint">지역, 통신사, MCC+MNC 또는 ISO 검색...</string>
     <string name="filter_configured">설정됨 (%1$d)</string>
     <string name="filter_show_system">시스템 앱 표시</string>
     <string name="selected">선택됨</string>
@@ -30,7 +31,7 @@
     <string name="global_sheet_subtitle">개별 설정이 없는 모든 대상 앱에 적용됩니다</string>
     <string name="badge_disabled">비활성화 (전역 재정의)</string>
     <string name="badge_follow_global">전역 기본값 따름</string>
-    <string name="presets_tip">원하는 지역을 탭하면 전역 기본 지역으로 설정됩니다 (5계층 모두 적용)</string>
+    <string name="presets_tip">원하는 지역을 탭하면 전역 기본 지역으로 설정됩니다 (5계층 적용)</string>
 
     <string name="custom_carrier_prefix">사용자 지정 통신사 · %1$s</string>
     <string name="quick_pick_region">원탭 지역 및 통신사 선택</string>
@@ -39,7 +40,7 @@
     <string name="label_mnc">MNC (2~3자리)</string>
     <string name="label_iso">ISO 코드</string>
     <string name="label_operator_name">통신사 이름</string>
-    <string name="hook_layers_hint">스푸핑 계층 (최고의 호환성을 위해 기본 전체 활성화)</string>
+    <string name="hook_layers_hint">스푸핑 계층 (기본 전체 활성화)</string>
     <string name="hook_sim_title">SIM 카드 정보</string>
     <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
     <string name="hook_network_title">모바일 네트워크 정보</string>
@@ -51,7 +52,7 @@
     <string name="hook_sysprop_title">시스템 속성</string>
     <string name="hook_sysprop_desc">SystemProperties gsm.sim.operator.* / gsm.operator.*</string>
 
-    <string name="snack_global_enabled">전역 기본 지역이 활성화되었습니다. 대상 앱을 재시작하세요.</string>
+    <string name="snack_global_enabled">전역 기본 지역이 활성화되었습니다.</string>
     <string name="snack_global_disabled">전역 기본 지역이 비활성화되었습니다.</string>
     <string name="snack_global_set">전역 기본 지역이 %1$s(으)로 설정되었습니다.</string>
     <string name="snack_app_saved">%1$s 설정이 저장되었습니다. 앱을 재시작하세요.</string>
@@ -63,9 +64,18 @@
     <string name="status_framework">프레임워크: %1$s</string>
     <string name="status_not_active_value">비활성</string>
 
-    <string name="settings_language_title">언어 설정 / Language</string>
-    <string name="settings_language_subtitle">앱 표시 언어를 즉시 전환</string>
+    <string name="settings_language_title">언어 설정</string>
+    <string name="settings_language_subtitle">탭하여 언어 목록 열기</string>
     <string name="lang_system">시스템 기본값</string>
+
+    <string name="settings_appearance_title">외관 및 UI 스타일</string>
+    <string name="settings_ui_style">UI 스타일</string>
+    <string name="style_material">Material UI</string>
+    <string name="style_miuix">MIUIX</string>
+    <string name="style_liquid_glass">리퀴드 글래스</string>
+    <string name="settings_color_source">테마 색상</string>
+    <string name="color_dynamic">시스템 동적 색상 (Monet)</string>
+    <string name="color_preset">프리셋 색상</string>
 
     <string name="diag_title">실시간 환경 진단 (5계층 API)</string>
     <string name="diag_empty">(비어 있음)</string>
@@ -74,14 +84,14 @@
     <string name="diag_unreadable">(읽기 불가)</string>
     <string name="diag_slot">슬롯 %1$d</string>
 
-    <string name="guide_title">사용 가이드 (루팅 및 비루팅 지원)</string>
-    <string name="guide_root_title">방법 1: 루팅 사용자 (LSPosed / Vector)</string>
-    <string name="guide_root_body">1. LSPosed 관리자에서 이 모듈을 활성화하고 대상 앱을 선택합니다.\n2. 앱 설정 탭에서 원하는 국가/통신사를 선택합니다.\n3. 대상 앱을 강제 종료 후 다시 실행합니다.</string>
-    <string name="guide_lspatch_title">방법 2: 비루팅 사용자 (LSPatch 로컬 / 통합 모드)</string>
-    <string name="guide_lspatch_body">1. 내장 ContentProvider 동기화를 위해 본 앱을 설치된 상태로 유지합니다.\n2. LSPatch로 대상 타사 APK를 패치합니다 (로컬 또는 통합 모드).\n3. 본 앱에서 전역 또는 앱별 지역을 선택한 후 패치된 앱을 재시작합니다.</string>
+    <string name="guide_title">사용 가이드 (루팅 / 비루팅)</string>
+    <string name="guide_root_title">방법 1: 루팅 (LSPosed / Vector)</string>
+    <string name="guide_root_body">1. LSPosed에서 본 모듈을 활성화하고 대상 앱을 선택.\n2. 앱 설정에서 지역 선택.\n3. 대상 앱 재시작.</string>
+    <string name="guide_lspatch_title">방법 2: 비루팅 (LSPatch 로컬 / 통합)</string>
+    <string name="guide_lspatch_body">1. ContentProvider 동기화를 위해 본 앱 설치 유지.\n2. LSPatch로 대상 APK 패치.\n3. 지역 설정 후 패치된 앱 재시작.</string>
 
-    <string name="about_title">정보 및 저작자 표시</string>
+    <string name="about_title">정보 및 라이선스</string>
     <string name="about_author">極客重案組 Geek Crimes Unit</string>
-    <string name="about_license">라이선스: CC BY-NC-SA 4.0 (상업적 이용 엄격 금지 · 출처 표기 시 수정 허용)</string>
+    <string name="about_license">라이선스: 비영리 및 특정 단체 제외 v1.0 (상업 금지 · 출처 표기 필수 · Anthropic/Claude 제외)</string>
     <string name="about_privacy">개인정보 보호: 100% 오프라인 · 인터넷 권한 없음 · 데이터 수집 제로</string>
 </resources>

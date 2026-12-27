@@ -2,24 +2,22 @@
 <resources>
     <string name="app_name">Carrier Craft 日行萬里</string>
     <string name="app_subtitle">Per-App Carrier MCC/MNC &amp; Region Spoofer</string>
-    <string name="xposed_description">Universal per-app carrier MCC/MNC &amp; region customization module (LSPosed &amp; non-root LSPatch) by Geek Crimes Unit</string>
+    <string name="xposed_description">Universal per-app carrier MCC/MNC &amp; region customization module (LSPosed &amp; LSPatch) — Geek Crimes Unit</string>
 
-    <!-- Tabs -->
     <string name="tab_apps">Apps</string>
     <string name="tab_presets">Regions</string>
     <string name="tab_settings">Status &amp; Settings</string>
 
-    <!-- Common -->
     <string name="refresh">Refresh</string>
     <string name="save_apply">Save &amp; Apply</string>
     <string name="clear_rule">Clear Rule</string>
+    <string name="close">Close</string>
     <string name="search_apps_hint">Search app name or package...</string>
-    <string name="search_presets_hint">Search country, carrier, MCC+MNC or ISO...</string>
+    <string name="search_presets_hint">Search region, carrier, MCC+MNC or ISO...</string>
     <string name="filter_configured">Configured (%1$d)</string>
     <string name="filter_show_system">Show System Apps</string>
     <string name="selected">Selected</string>
 
-    <!-- Region Groups -->
     <string name="group_all">All</string>
     <string name="group_east_asia">East Asia</string>
     <string name="group_north_america">North America</string>
@@ -27,7 +25,6 @@
     <string name="group_sea_south_asia">SE &amp; South Asia</string>
     <string name="group_oceania_sa">Oceania &amp; S. America</string>
 
-    <!-- Global Banner -->
     <string name="global_card_title">Global Default Region (Recommended for LSPatch)</string>
     <string name="global_card_empty">Tap to choose a default region</string>
     <string name="global_sheet_title">Global Default Region</string>
@@ -36,7 +33,6 @@
     <string name="badge_follow_global">Follows Global Default</string>
     <string name="presets_tip">Tap any region to set it as the Global Default (covers all 5 hook layers)</string>
 
-    <!-- Sheet -->
     <string name="custom_carrier_prefix">Custom Carrier · %1$s</string>
     <string name="quick_pick_region">One-Tap Region &amp; Carrier Picker</string>
     <string name="advanced_settings_title">Advanced: Manual Values &amp; 5 Hook Layers</string>
@@ -56,7 +52,6 @@
     <string name="hook_sysprop_title">System Properties</string>
     <string name="hook_sysprop_desc">SystemProperties gsm.sim.operator.* / gsm.operator.*</string>
 
-    <!-- Snackbars -->
     <string name="snack_global_enabled">Global default enabled. Restart target apps to apply.</string>
     <string name="snack_global_disabled">Global default disabled.</string>
     <string name="snack_global_set">Global default set to %1$s. Restart target apps.</string>
@@ -64,15 +59,23 @@
     <string name="snack_app_cleared">Cleared custom rule for %1$s.</string>
     <string name="snack_global_updated">Global default updated. Restart target apps.</string>
 
-    <!-- Status, Settings & Guide -->
     <string name="status_active">Module Active</string>
     <string name="status_inactive">Not Hooked on Self (Normal for LSPatch-only usage)</string>
     <string name="status_framework">Framework: %1$s</string>
     <string name="status_not_active_value">Inactive</string>
 
-    <string name="settings_language_title">Language / 語言設定</string>
-    <string name="settings_language_subtitle">Switch app display language immediately</string>
+    <string name="settings_language_title">Language</string>
+    <string name="settings_language_subtitle">Tap to choose interface language</string>
     <string name="lang_system">System Default</string>
+
+    <string name="settings_appearance_title">Appearance &amp; Theme</string>
+    <string name="settings_ui_style">UI Style</string>
+    <string name="style_material">Material UI</string>
+    <string name="style_miuix">MIUIX</string>
+    <string name="style_liquid_glass">Liquid Glass</string>
+    <string name="settings_color_source">Theme Color</string>
+    <string name="color_dynamic">System Dynamic (Monet)</string>
+    <string name="color_preset">Preset Colors</string>
 
     <string name="diag_title">Live Environment Diagnostics (5 Layers)</string>
     <string name="diag_empty">(Empty)</string>
@@ -82,13 +85,13 @@
     <string name="diag_slot">Slot %1$d</string>
 
     <string name="guide_title">User Guide (Root &amp; Non-Root)</string>
-    <string name="guide_root_title">Method 1: Root Users (LSPosed / Vector)</string>
-    <string name="guide_root_body">1. Enable Carrier Craft in LSPosed Manager and check your target apps (you can also check this app to test).\n2. Pick a region for each app in the Apps tab.\n3. Force-stop and relaunch the target app.</string>
-    <string name="guide_lspatch_title">Method 2: Non-Root Users (LSPatch Local / Integrated)</string>
-    <string name="guide_lspatch_body">1. Keep Carrier Craft installed on your device so its built-in ContentProvider can sync rules to patched apps.\n2. Patch your target third-party APK with LSPatch:\n   • Local Mode: Patch the app, then enable Carrier Craft in LSPatch Manager.\n   • Integrated Mode: Embed the Carrier Craft APK directly while patching.\n3. Enable Global Default or set a per-app region here, then relaunch the patched app!</string>
+    <string name="guide_root_title">Method 1: Root (LSPosed / Vector)</string>
+    <string name="guide_root_body">1. Enable Carrier Craft in LSPosed Manager and check target apps.\n2. Pick a region in the Apps tab.\n3. Force-stop and relaunch target apps.</string>
+    <string name="guide_lspatch_title">Method 2: Non-Root (LSPatch Local / Integrated)</string>
+    <string name="guide_lspatch_body">1. Keep Carrier Craft installed for ContentProvider sync.\n2. Patch target APK with LSPatch (Local or Integrated mode).\n3. Set Global Default or per-app region here, then relaunch the patched app.</string>
 
-    <string name="about_title">About &amp; Attribution</string>
+    <string name="about_title">About &amp; License</string>
     <string name="about_author">極客重案組 Geek Crimes Unit</string>
-    <string name="about_license">License: CC BY-NC-SA 4.0 (Strictly Non-Commercial · Modifications Allowed with Attribution)</string>
+    <string name="about_license">License: Geek Crimes Unit Non-Commercial &amp; Entity-Excluded v1.0 (No Commercial · Attribution Required · Excludes Anthropic &amp; Claude)</string>
     <string name="about_privacy">Privacy: 100% Offline · Zero Internet Permission · Zero Tracking</string>
 </resources>

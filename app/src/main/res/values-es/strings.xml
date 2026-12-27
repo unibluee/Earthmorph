@@ -2,7 +2,7 @@
 <resources>
     <string name="app_name">Carrier Craft 日行萬里</string>
     <string name="app_subtitle">Personalización de Operador MCC/MNC y Región</string>
-    <string name="xposed_description">Módulo universal de suplantación de operador MCC/MNC y región por app (LSPosed y LSPatch sin Root) — Geek Crimes Unit</string>
+    <string name="xposed_description">Módulo universal de operador MCC/MNC y región por app (LSPosed y LSPatch) — Geek Crimes Unit</string>
 
     <string name="tab_apps">Apps</string>
     <string name="tab_presets">Regiones</string>
@@ -11,8 +11,9 @@
     <string name="refresh">Actualizar</string>
     <string name="save_apply">Guardar y Aplicar</string>
     <string name="clear_rule">Borrar Regla</string>
+    <string name="close">Cerrar</string>
     <string name="search_apps_hint">Buscar app o paquete...</string>
-    <string name="search_presets_hint">Buscar país, operador, MCC+MNC o ISO...</string>
+    <string name="search_presets_hint">Buscar región, operador, MCC+MNC o ISO...</string>
     <string name="filter_configured">Configuradas (%1$d)</string>
     <string name="filter_show_system">Mostrar Apps del Sistema</string>
     <string name="selected">Seleccionado</string>
@@ -27,7 +28,7 @@
     <string name="global_card_title">Región Global Predeterminada (Recomendado para LSPatch)</string>
     <string name="global_card_empty">Toca para elegir una región predeterminada</string>
     <string name="global_sheet_title">Región Global Predeterminada</string>
-    <string name="global_sheet_subtitle">Se aplica a todas las apps en alcance o parcheadas con LSPatch sin regla individual</string>
+    <string name="global_sheet_subtitle">Se aplica a todas las apps sin regla individual</string>
     <string name="badge_disabled">Desactivado (Anula Global)</string>
     <string name="badge_follow_global">Sigue la Región Global</string>
     <string name="presets_tip">Toca cualquier región para establecerla como predeterminada global (5 capas activas)</string>
@@ -39,7 +40,7 @@
     <string name="label_mnc">MNC (2–3 dígitos)</string>
     <string name="label_iso">Código ISO</string>
     <string name="label_operator_name">Nombre del Operador</string>
-    <string name="hook_layers_hint">Capas de suplantación (Todas activas por defecto para máxima compatibilidad)</string>
+    <string name="hook_layers_hint">Capas de suplantación (Todas activas por defecto)</string>
     <string name="hook_sim_title">Información de Tarjeta SIM</string>
     <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
     <string name="hook_network_title">Información de Red Celular</string>
@@ -63,9 +64,18 @@
     <string name="status_framework">Marco: %1$s</string>
     <string name="status_not_active_value">Inactivo</string>
 
-    <string name="settings_language_title">Idioma / Language</string>
-    <string name="settings_language_subtitle">Cambia el idioma de la interfaz al instante</string>
+    <string name="settings_language_title">Idioma</string>
+    <string name="settings_language_subtitle">Toca para abrir el menú de idiomas</string>
     <string name="lang_system">Predeterminado del sistema</string>
+
+    <string name="settings_appearance_title">Apariencia y Estilo</string>
+    <string name="settings_ui_style">Estilo de Interfaz</string>
+    <string name="style_material">Material UI</string>
+    <string name="style_miuix">MIUIX</string>
+    <string name="style_liquid_glass">Cristal Líquido</string>
+    <string name="settings_color_source">Color del Tema</string>
+    <string name="color_dynamic">Color del Sistema (Monet)</string>
+    <string name="color_preset">Colores Predefinidos</string>
 
     <string name="diag_title">Diagnóstico en Vivo (5 Capas API)</string>
     <string name="diag_empty">(Vacío)</string>
@@ -75,13 +85,13 @@
     <string name="diag_slot">Ranura %1$d</string>
 
     <string name="guide_title">Guía de Uso (Root y Sin Root)</string>
-    <string name="guide_root_title">Método 1: Usuarios Root (LSPosed / Vector)</string>
-    <string name="guide_root_body">1. Activa Carrier Craft en LSPosed Manager y marca las apps objetivo.\n2. Selecciona una región para cada app en la pestaña Apps.\n3. Detén y vuelve a abrir la app objetivo.</string>
-    <string name="guide_lspatch_title">Método 2: Usuarios Sin Root (LSPatch Local / Integrado)</string>
-    <string name="guide_lspatch_body">1. Mantén Carrier Craft instalado para sincronizar reglas vía ContentProvider.\n2. Parchea el APK objetivo con LSPatch:\n   • Modo Local: Parchea la app y activa Carrier Craft en LSPatch Manager.\n   • Modo Integrado: Incrusta el APK de Carrier Craft al parchear.\n3. Activa la Región Global o configura la app aquí y reiníciala.</string>
+    <string name="guide_root_title">Método 1: Root (LSPosed / Vector)</string>
+    <string name="guide_root_body">1. Activa Carrier Craft en LSPosed Manager y marca las apps objetivo.\n2. Selecciona una región en la pestaña Apps.\n3. Detén y reinicia las apps objetivo.</string>
+    <string name="guide_lspatch_title">Método 2: Sin Root (LSPatch Local / Integrado)</string>
+    <string name="guide_lspatch_body">1. Mantén Carrier Craft instalado para sincronizar vía ContentProvider.\n2. Parchea el APK con LSPatch (Modo Local o Integrado).\n3. Configura la región aquí y reinicia la app parcheada.</string>
 
-    <string name="about_title">Acerca de y Atribución</string>
+    <string name="about_title">Acerca de y Licencia</string>
     <string name="about_author">極客重案組 Geek Crimes Unit</string>
-    <string name="about_license">Licencia: CC BY-NC-SA 4.0 (Uso comercial prohibido · Modificaciones permitidas con atribución)</string>
+    <string name="about_license">Licencia: No Comercial y Exclusión de Entidades v1.0 (Sin uso comercial · Atribución obligatoria · Excluye Anthropic y Claude)</string>
     <string name="about_privacy">Privacidad: 100% sin conexión · Sin permiso de Internet · Cero rastreo</string>
 </resources>

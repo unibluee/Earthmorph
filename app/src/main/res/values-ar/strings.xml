@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_subtitle">تخصيص مشغل الشبكة MCC/MNC والمنطقة لكل تطبيق</string>
+    <string name="xposed_description">وحدة تخصيص MCC/MNC والمنطقة لكل تطبيق (LSPosed و LSPatch) — Geek Crimes Unit</string>
+
+    <string name="tab_apps">التطبيقات</string>
+    <string name="tab_presets">المناطق</string>
+    <string name="tab_settings">الحالة والإعدادات</string>
+
+    <string name="refresh">تحديث</string>
+    <string name="save_apply">حفظ وتطبيق</string>
+    <string name="clear_rule">مسح</string>
+    <string name="close">إغلاق</string>
+    <string name="search_apps_hint">ابحث عن تطبيق أو حزمة...</string>
+    <string name="search_presets_hint">ابحث عن منطقة أو مشغل أو MCC+MNC...</string>
+    <string name="filter_configured">مُعدّ (%1$d)</string>
+    <string name="filter_show_system">تطبيقات النظام</string>
+    <string name="selected">محدد</string>
+
+    <string name="group_all">الكل</string>
+    <string name="group_east_asia">شرق آسيا</string>
+    <string name="group_north_america">أمريكا الشمالية</string>
+    <string name="group_europe">أوروبا</string>
+    <string name="group_sea_south_asia">جنوب وجنوب شرق آسيا</string>
+    <string name="group_oceania_sa">أوقيانوسيا وأمريكا الجنوبية</string>
+
+    <string name="global_card_title">المنطقة الافتراضية العامة (موصى به لـ LSPatch)</string>
+    <string name="global_card_empty">اضغط لاختيار منطقة افتراضية</string>
+    <string name="global_sheet_title">المنطقة الافتراضية العامة</string>
+    <string name="global_sheet_subtitle">تُطبق على جميع التطبيقات بدون قاعدة خاصة</string>
+    <string name="badge_disabled">معطل</string>
+    <string name="badge_follow_global">يتبع الإعداد العام</string>
+    <string name="presets_tip">اضغط على أي منطقة لتعيينها كافتراضية عامة (5 طبقات)</string>
+
+    <string name="custom_carrier_prefix">مشغل مخصص · %1$s</string>
+    <string name="quick_pick_region">اختيار سريع للمنطقة والمشغل</string>
+    <string name="advanced_settings_title">متقدم: القيم اليدوية وطبقات Hook الخمس</string>
+    <string name="label_mcc">MCC (3 أرقام)</string>
+    <string name="label_mnc">MNC (2–3 أرقام)</string>
+    <string name="label_iso">رمز ISO</string>
+    <string name="label_operator_name">اسم المشغل</string>
+    <string name="hook_layers_hint">طبقات التمويه (كلها مفعلة افتراضياً)</string>
+    <string name="hook_sim_title">بيانات شريحة SIM</string>
+    <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
+    <string name="hook_network_title">بيانات الشبكة الخلوية</string>
+    <string name="hook_network_desc">TelephonyManager.getNetworkOperator / CountryIso / Name</string>
+    <string name="hook_sub_title">معلومات الشريحتين / الاشتراك</string>
+    <string name="hook_sub_desc">SubscriptionInfo MCC / MNC / CountryIso / CarrierName</string>
+    <string name="hook_config_title">إعدادات موارد النظام</string>
+    <string name="hook_config_desc">حقول mcc / mnc في Resources.getConfiguration()</string>
+    <string name="hook_sysprop_title">خصائص النظام</string>
+    <string name="hook_sysprop_desc">SystemProperties gsm.sim.operator.* / gsm.operator.*</string>
+
+    <string name="snack_global_enabled">تم تفعيل المنطقة العامة.</string>
+    <string name="snack_global_disabled">تم تعطيل المنطقة العامة.</string>
+    <string name="snack_global_set">تم تعيين المنطقة العامة إلى %1$s.</string>
+    <string name="snack_app_saved">تم الحفظ لـ %1$s. أعد تشغيل التطبيق.</string>
+    <string name="snack_app_cleared">تم مسح قاعدة %1$s.</string>
+    <string name="snack_global_updated">تم تحديث المنطقة العامة.</string>
+
+    <string name="status_active">الوحدة نشطة</string>
+    <string name="status_inactive">غير محقون في نفسه (طبيعي عند استخدام LSPatch)</string>
+    <string name="status_framework">الإطار: %1$s</string>
+    <string name="status_not_active_value">غير نشط</string>
+
+    <string name="settings_language_title">اللغة</string>
+    <string name="settings_language_subtitle">اضغط لاختيار لغة الواجهة</string>
+    <string name="lang_system">افتراضي النظام</string>
+
+    <string name="settings_appearance_title">المظهر والنمط</string>
+    <string name="settings_ui_style">نمط الواجهة</string>
+    <string name="style_material">Material UI</string>
+    <string name="style_miuix">MIUIX</string>
+    <string name="style_liquid_glass">الزجاج السائل</string>
+    <string name="settings_color_source">لون المظهر</string>
+    <string name="color_dynamic">ألوان النظام (Monet)</string>
+    <string name="color_preset">ألوان جاهزة</string>
+
+    <string name="diag_title">تشخيص مباشر (5 طبقات API)</string>
+    <string name="diag_empty">(فارغ)</string>
+    <string name="diag_no_perm">لا يوجد إذن أو لا توجد شريحة نشطة</string>
+    <string name="diag_perm_needed">يتطلب READ_PHONE_STATE أو تقييد النظام</string>
+    <string name="diag_unreadable">(غير قابل للقراءة)</string>
+    <string name="diag_slot">الشريحة %1$d</string>
+
+    <string name="guide_title">دليل الاستخدام (روت وبدون روت)</string>
+    <string name="guide_root_title">الطريقة 1: روت (LSPosed / Vector)</string>
+    <string name="guide_root_body">1. فعّل الوحدة في LSPosed وحدد التطبيقات المستهدفة.\n2. اختر المنطقة من تبويب التطبيقات.\n3. أعد تشغيل التطبيق المستهدف.</string>
+    <string name="guide_lspatch_title">الطريقة 2: بدون روت (LSPatch)</string>
+    <string name="guide_lspatch_body">1. أبقِ هذا التطبيق مثبتاً لمزامنة ContentProvider.\n2. عدّل ملف APK المستهدف عبر LSPatch.\n3. حدد المنطقة هنا وأعد تشغيل التطبيق المعدل.</string>
+
+    <string name="about_title">حول والترخيص</string>
+    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_license">الترخيص: غير تجاري مع استثناء جهات محددة v1.0 (يُمنع الاستخدام التجاري · الإشارة للمصدر إلزامية · يستثني Anthropic و Claude)</string>
+    <string name="about_privacy">الخصوصية: يعمل 100% دون اتصال · بلا إذن إنترنت · صفر تتبع</string>
+</resources>

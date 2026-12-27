@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_subtitle">Personnalisation d\'Opérateur MCC/MNC et Région</string>
+    <string name="xposed_description">Module universel d\'opérateur MCC/MNC par application (LSPosed &amp; LSPatch) — Geek Crimes Unit</string>
+
+    <string name="tab_apps">Apps</string>
+    <string name="tab_presets">Régions</string>
+    <string name="tab_settings">État et Paramètres</string>
+
+    <string name="refresh">Actualiser</string>
+    <string name="save_apply">Enregistrer</string>
+    <string name="clear_rule">Effacer</string>
+    <string name="close">Fermer</string>
+    <string name="search_apps_hint">Rechercher une application...</string>
+    <string name="search_presets_hint">Rechercher région, opérateur, MCC+MNC ou ISO...</string>
+    <string name="filter_configured">Configurées (%1$d)</string>
+    <string name="filter_show_system">Apps système</string>
+    <string name="selected">Sélectionné</string>
+
+    <string name="group_all">Tout</string>
+    <string name="group_east_asia">Asie de l\'Est</string>
+    <string name="group_north_america">Amérique du Nord</string>
+    <string name="group_europe">Europe</string>
+    <string name="group_sea_south_asia">Asie du Sud-Est &amp; Sud</string>
+    <string name="group_oceania_sa">Océanie &amp; Amérique du Sud</string>
+
+    <string name="global_card_title">Région Globale par Défaut (Recommandé pour LSPatch)</string>
+    <string name="global_card_empty">Appuyez pour choisir une région</string>
+    <string name="global_sheet_title">Région Globale par Défaut</string>
+    <string name="global_sheet_subtitle">Appliquée aux apps sans règle individuelle</string>
+    <string name="badge_disabled">Désactivé</string>
+    <string name="badge_follow_global">Suit la région globale</string>
+    <string name="presets_tip">Appuyez sur une région pour la définir par défaut (5 couches)</string>
+
+    <string name="custom_carrier_prefix">Opérateur personnalisé · %1$s</string>
+    <string name="quick_pick_region">Sélection rapide de région et d\'opérateur</string>
+    <string name="advanced_settings_title">Avancé : Valeurs manuelles et 5 couches Hook</string>
+    <string name="label_mcc">MCC (3 chiffres)</string>
+    <string name="label_mnc">MNC (2–3 chiffres)</string>
+    <string name="label_iso">Code ISO</string>
+    <string name="label_operator_name">Nom de l\'opérateur</string>
+    <string name="hook_layers_hint">Couches Hook (toutes actives par défaut)</string>
+    <string name="hook_sim_title">Infos carte SIM</string>
+    <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
+    <string name="hook_network_title">Infos réseau cellulaire</string>
+    <string name="hook_network_desc">TelephonyManager.getNetworkOperator / CountryIso / Name</string>
+    <string name="hook_sub_title">Double SIM / Abonnement</string>
+    <string name="hook_sub_desc">SubscriptionInfo MCC / MNC / CountryIso / CarrierName</string>
+    <string name="hook_config_title">Configuration des ressources</string>
+    <string name="hook_config_desc">Champs mcc / mnc dans Resources.getConfiguration()</string>
+    <string name="hook_sysprop_title">Propriétés système</string>
+    <string name="hook_sysprop_desc">SystemProperties gsm.sim.operator.* / gsm.operator.*</string>
+
+    <string name="snack_global_enabled">Région globale activée.</string>
+    <string name="snack_global_disabled">Région globale désactivée.</string>
+    <string name="snack_global_set">Région globale définie sur %1$s.</string>
+    <string name="snack_app_saved">Règle enregistrée pour %1$s. Redémarrez l\'app.</string>
+    <string name="snack_app_cleared">Règle supprimée pour %1$s.</string>
+    <string name="snack_global_updated">Région globale mise à jour.</string>
+
+    <string name="status_active">Module actif</string>
+    <string name="status_inactive">Non injecté sur lui-même (Normal avec LSPatch seul)</string>
+    <string name="status_framework">Framework : %1$s</string>
+    <string name="status_not_active_value">Inactif</string>
+
+    <string name="settings_language_title">Langue</string>
+    <string name="settings_language_subtitle">Appuyez pour choisir la langue</string>
+    <string name="lang_system">Par défaut du système</string>
+
+    <string name="settings_appearance_title">Apparence et Style</string>
+    <string name="settings_ui_style">Style d\'interface</string>
+    <string name="style_material">Material UI</string>
+    <string name="style_miuix">MIUIX</string>
+    <string name="style_liquid_glass">Verre Liquide</string>
+    <string name="settings_color_source">Couleur du thème</string>
+    <string name="color_dynamic">Couleur système (Monet)</string>
+    <string name="color_preset">Couleurs prédéfinies</string>
+
+    <string name="diag_title">Diagnostic en direct (5 couches API)</string>
+    <string name="diag_empty">(Vide)</string>
+    <string name="diag_no_perm">Aucune permission ou SIM inactive</string>
+    <string name="diag_perm_needed">Requiert READ_PHONE_STATE ou restreint par l\'OS</string>
+    <string name="diag_unreadable">(Illisible)</string>
+    <string name="diag_slot">Emplacement %1$d</string>
+
+    <string name="guide_title">Guide d\'utilisation (Root et Sans Root)</string>
+    <string name="guide_root_title">Méthode 1 : Root (LSPosed / Vector)</string>
+    <string name="guide_root_body">1. Activez le module dans LSPosed et cochez vos apps cibles.\n2. Choisissez une région dans l\'onglet Apps.\n3. Redémarrez l\'app cible.</string>
+    <string name="guide_lspatch_title">Méthode 2 : Sans Root (LSPatch Local / Intégré)</string>
+    <string name="guide_lspatch_body">1. Gardez cette app installée pour la synchro ContentProvider.\n2. Patchez l\'APK cible avec LSPatch.\n3. Définissez la région ici puis redémarrez l\'app patchée.</string>
+
+    <string name="about_title">À propos et Licence</string>
+    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_license">Licence : Non Commerciale &amp; Exclusion d\'Entités v1.0 (Usage commercial interdit · Attribution requise · Exclut Anthropic &amp; Claude)</string>
+    <string name="about_privacy">Confidentialité : 100% hors ligne · Sans permission Internet · Zéro collecte</string>
+</resources>

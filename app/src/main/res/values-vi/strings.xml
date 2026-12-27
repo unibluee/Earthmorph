@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_subtitle">Tùy chỉnh nhà mạng MCC/MNC &amp; khu vực theo ứng dụng</string>
+    <string name="xposed_description">Mô-đun tùy chỉnh nhà mạng MCC/MNC cho mọi ứng dụng (LSPosed &amp; LSPatch) — Geek Crimes Unit</string>
+
+    <string name="tab_apps">Ứng dụng</string>
+    <string name="tab_presets">Khu vực</string>
+    <string name="tab_settings">Trạng thái &amp; Cài đặt</string>
+
+    <string name="refresh">Làm mới</string>
+    <string name="save_apply">Lưu &amp; Áp dụng</string>
+    <string name="clear_rule">Xóa quy tắc</string>
+    <string name="close">Đóng</string>
+    <string name="search_apps_hint">Tìm tên ứng dụng hoặc gói...</string>
+    <string name="search_presets_hint">Tìm khu vực, nhà mạng, MCC+MNC hoặc ISO...</string>
+    <string name="filter_configured">Đã cấu hình (%1$d)</string>
+    <string name="filter_show_system">Hiện ứng dụng hệ thống</string>
+    <string name="selected">Đã chọn</string>
+
+    <string name="group_all">Tất cả</string>
+    <string name="group_east_asia">Đông Á</string>
+    <string name="group_north_america">Bắc Mỹ</string>
+    <string name="group_europe">Châu Âu</string>
+    <string name="group_sea_south_asia">Đông Nam Á &amp; Nam Á</string>
+    <string name="group_oceania_sa">Châu Đại Dương &amp; Nam Mỹ</string>
+
+    <string name="global_card_title">Khu vực mặc định toàn cục (Khuyên dùng cho LSPatch)</string>
+    <string name="global_card_empty">Nhấn để chọn khu vực mặc định</string>
+    <string name="global_sheet_title">Khu vực mặc định toàn cục</string>
+    <string name="global_sheet_subtitle">Áp dụng cho mọi ứng dụng không có quy tắc riêng</string>
+    <string name="badge_disabled">Đã tắt</string>
+    <string name="badge_follow_global">Theo mặc định toàn cục</string>
+    <string name="presets_tip">Nhấn vào khu vực bất kỳ để đặt làm mặc định toàn cục (5 lớp)</string>
+
+    <string name="custom_carrier_prefix">Nhà mạng tùy chỉnh · %1$s</string>
+    <string name="quick_pick_region">Chọn nhanh khu vực &amp; nhà mạng</string>
+    <string name="advanced_settings_title">Nâng cao: Tham số thủ công &amp; 5 lớp Hook</string>
+    <string name="label_mcc">MCC (3 chữ số)</string>
+    <string name="label_mnc">MNC (2–3 chữ số)</string>
+    <string name="label_iso">Mã ISO</string>
+    <string name="label_operator_name">Tên nhà mạng</string>
+    <string name="hook_layers_hint">Các lớp giả mạo (mặc định bật tất cả)</string>
+    <string name="hook_sim_title">Thông tin thẻ SIM</string>
+    <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
+    <string name="hook_network_title">Thông tin mạng di động</string>
+    <string name="hook_network_desc">TelephonyManager.getNetworkOperator / CountryIso / Name</string>
+    <string name="hook_sub_title">Dual-SIM / Thuê bao</string>
+    <string name="hook_sub_desc">SubscriptionInfo MCC / MNC / CountryIso / CarrierName</string>
+    <string name="hook_config_title">Cấu hình tài nguyên hệ thống</string>
+    <string name="hook_config_desc">Trường mcc / mnc trong Resources.getConfiguration()</string>
+    <string name="hook_sysprop_title">Thuộc tính hệ thống</string>
+    <string name="hook_sysprop_desc">SystemProperties gsm.sim.operator.* / gsm.operator.*</string>
+
+    <string name="snack_global_enabled">Đã bật khu vực mặc định toàn cục.</string>
+    <string name="snack_global_disabled">Đã tắt khu vực mặc định toàn cục.</string>
+    <string name="snack_global_set">Đã đặt mặc định toàn cục thành %1$s.</string>
+    <string name="snack_app_saved">Đã lưu cho %1$s. Hãy khởi động lại ứng dụng.</string>
+    <string name="snack_app_cleared">Đã xóa quy tắc cho %1$s.</string>
+    <string name="snack_global_updated">Đã cập nhật khu vực mặc định.</string>
+
+    <string name="status_active">Mô-đun đang hoạt động</string>
+    <string name="status_inactive">Chưa tiêm vào chính nó (Bình thường với LSPatch)</string>
+    <string name="status_framework">Khung: %1$s</string>
+    <string name="status_not_active_value">Chưa kích hoạt</string>
+
+    <string name="settings_language_title">Ngôn ngữ</string>
+    <string name="settings_language_subtitle">Nhấn để mở danh sách ngôn ngữ</string>
+    <string name="lang_system">Mặc định hệ thống</string>
+
+    <string name="settings_appearance_title">Giao diện &amp; Phong cách</string>
+    <string name="settings_ui_style">Phong cách UI</string>
+    <string name="style_material">Material UI</string>
+    <string name="style_miuix">MIUIX</string>
+    <string name="style_liquid_glass">Kính Lỏng</string>
+    <string name="settings_color_source">Màu chủ đề</string>
+    <string name="color_dynamic">Màu hệ thống (Monet)</string>
+    <string name="color_preset">Màu có sẵn</string>
+
+    <string name="diag_title">Chẩn đoán trực tiếp (5 lớp API)</string>
+    <string name="diag_empty">(Trống)</string>
+    <string name="diag_no_perm">Không có quyền hoặc không có SIM hoạt động</string>
+    <string name="diag_perm_needed">Cần quyền READ_PHONE_STATE hoặc bị hệ thống giới hạn</string>
+    <string name="diag_unreadable">(Không đọc được)</string>
+    <string name="diag_slot">Khe %1$d</string>
+
+    <string name="guide_title">Hướng dẫn sử dụng (Root &amp; Không Root)</string>
+    <string name="guide_root_title">Cách 1: Root (LSPosed / Vector)</string>
+    <string name="guide_root_body">1. Bật mô-đun trong LSPosed và chọn ứng dụng mục tiêu.\n2. Chọn khu vực trong thẻ Ứng dụng.\n3. Khởi động lại ứng dụng mục tiêu.</string>
+    <string name="guide_lspatch_title">Cách 2: Không Root (LSPatch Cục bộ / Tích hợp)</string>
+    <string name="guide_lspatch_body">1. Giữ ứng dụng này cài đặt để đồng bộ qua ContentProvider.\n2. Vá APK mục tiêu bằng LSPatch.\n3. Chọn khu vực tại đây và khởi động lại ứng dụng đã vá.</string>
+
+    <string name="about_title">Giới thiệu &amp; Giấy phép</string>
+    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_license">Giấy phép: Phi thương mại &amp; Loại trừ thực thể v1.0 (Cấm thương mại · Bắt buộc ghi nguồn · Loại trừ Anthropic &amp; Claude)</string>
+    <string name="about_privacy">Quyền riêng tư: 100% ngoại tuyến · Không quyền Internet · Không theo dõi</string>
+</resources>

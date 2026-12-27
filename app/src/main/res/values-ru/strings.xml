@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Carrier Craft 日行萬里</string>
+    <string name="app_subtitle">Подмена оператора MCC/MNC и региона</string>
+    <string name="xposed_description">Универсальный модуль подмены MCC/MNC и региона (LSPosed и LSPatch) — Geek Crimes Unit</string>
+
+    <string name="tab_apps">Приложения</string>
+    <string name="tab_presets">Регионы</string>
+    <string name="tab_settings">Статус и настройки</string>
+
+    <string name="refresh">Обновить</string>
+    <string name="save_apply">Сохранить</string>
+    <string name="clear_rule">Сбросить</string>
+    <string name="close">Закрыть</string>
+    <string name="search_apps_hint">Поиск приложения или пакета...</string>
+    <string name="search_presets_hint">Поиск региона, оператора, MCC+MNC или ISO...</string>
+    <string name="filter_configured">Настроено (%1$d)</string>
+    <string name="filter_show_system">Системные</string>
+    <string name="selected">Выбрано</string>
+
+    <string name="group_all">Все</string>
+    <string name="group_east_asia">Восточная Азия</string>
+    <string name="group_north_america">Северная Америка</string>
+    <string name="group_europe">Европа</string>
+    <string name="group_sea_south_asia">ЮВА и Южная Азия</string>
+    <string name="group_oceania_sa">Океания и Ю. Америка</string>
+
+    <string name="global_card_title">Глобальный регион (Рекомендуется для LSPatch)</string>
+    <string name="global_card_empty">Нажмите для выбора региона</string>
+    <string name="global_sheet_title">Глобальный регион по умолчанию</string>
+    <string name="global_sheet_subtitle">Применяется ко всем приложениям без личного правила</string>
+    <string name="badge_disabled">Отключено</string>
+    <string name="badge_follow_global">Глобальный регион</string>
+    <string name="presets_tip">Нажмите на регион, чтобы задать глобально (все 5 слоев)</string>
+
+    <string name="custom_carrier_prefix">Свой оператор · %1$s</string>
+    <string name="quick_pick_region">Быстрый выбор региона и оператора</string>
+    <string name="advanced_settings_title">Дополнительно: ручной ввод и 5 слоев Hook</string>
+    <string name="label_mcc">MCC (3 цифры)</string>
+    <string name="label_mnc">MNC (2–3 цифры)</string>
+    <string name="label_iso">Код ISO</string>
+    <string name="label_operator_name">Имя оператора</string>
+    <string name="hook_layers_hint">Слои подмены (все включены по умолчанию)</string>
+    <string name="hook_sim_title">Данные SIM-карты</string>
+    <string name="hook_sim_desc">TelephonyManager.getSimOperator / CountryIso / Name</string>
+    <string name="hook_network_title">Данные сотовой сети</string>
+    <string name="hook_network_desc">TelephonyManager.getNetworkOperator / CountryIso / Name</string>
+    <string name="hook_sub_title">Dual-SIM / Подписки</string>
+    <string name="hook_sub_desc">SubscriptionInfo MCC / MNC / CountryIso / CarrierName</string>
+    <string name="hook_config_title">Конфигурация ресурсов</string>
+    <string name="hook_config_desc">Поля mcc / mnc в Resources.getConfiguration()</string>
+    <string name="hook_sysprop_title">Системные свойства</string>
+    <string name="hook_sysprop_desc">SystemProperties gsm.sim.operator.* / gsm.operator.*</string>
+
+    <string name="snack_global_enabled">Глобальный регион включен.</string>
+    <string name="snack_global_disabled">Глобальный регион выключен.</string>
+    <string name="snack_global_set">Выбран глобальный регион: %1$s.</string>
+    <string name="snack_app_saved">Сохранено для %1$s. Перезапустите приложение.</string>
+    <string name="snack_app_cleared">Правило для %1$s удалено.</string>
+    <string name="snack_global_updated">Глобальный регион обновлен.</string>
+
+    <string name="status_active">Модуль активен</string>
+    <string name="status_inactive">Не внедрен в себя (нормально для LSPatch)</string>
+    <string name="status_framework">Фреймворк: %1$s</string>
+    <string name="status_not_active_value">Неактивен</string>
+
+    <string name="settings_language_title">Язык</string>
+    <string name="settings_language_subtitle">Нажмите для выбора языка</string>
+    <string name="lang_system">Системный</string>
+
+    <string name="settings_appearance_title">Внешний вид и тема</string>
+    <string name="settings_ui_style">Стиль интерфейса</string>
+    <string name="style_material">Material UI</string>
+    <string name="style_miuix">MIUIX</string>
+    <string name="style_liquid_glass">Жидкое стекло</string>
+    <string name="settings_color_source">Цветовая схема</string>
+    <string name="color_dynamic">Системный цвет (Monet)</string>
+    <string name="color_preset">Готовые цвета</string>
+
+    <string name="diag_title">Диагностика в реальном времени (5 слоев)</string>
+    <string name="diag_empty">(Пусто)</string>
+    <string name="diag_no_perm">Нет прав или активной SIM</string>
+    <string name="diag_perm_needed">Требуется READ_PHONE_STATE или ограничение ОС</string>
+    <string name="diag_unreadable">(Недоступно)</string>
+    <string name="diag_slot">Слот %1$d</string>
+
+    <string name="guide_title">Руководство (Root и без Root)</string>
+    <string name="guide_root_title">Способ 1: Root (LSPosed / Vector)</string>
+    <string name="guide_root_body">1. Включите модуль в LSPosed и отметьте целевые приложения.\n2. Выберите регион во вкладке Приложения.\n3. Перезапустите целевое приложение.</string>
+    <string name="guide_lspatch_title">Способ 2: Без Root (LSPatch)</string>
+    <string name="guide_lspatch_body">1. Не удаляйте это приложение (нужен ContentProvider).\n2. Пропатчите нужный APK через LSPatch.\n3. Задайте регион здесь и перезапустите пропатченное приложение.</string>
+
+    <string name="about_title">О программе и лицензия</string>
+    <string name="about_author">極客重案組 Geek Crimes Unit</string>
+    <string name="about_license">Лицензия: Некоммерческая с исключением организаций v1.0 (Без коммерции · Указание авторства · Исключает Anthropic и Claude)</string>
+    <string name="about_privacy">Приватность: 100% офлайн · Без доступа в интернет · Ноль телеметрии</string>
+</resources>

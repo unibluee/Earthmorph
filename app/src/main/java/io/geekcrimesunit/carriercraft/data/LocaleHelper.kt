@@ -12,12 +12,18 @@ data class AppLanguageOption(
 object LocaleHelper {
     val supportedLanguages: List<AppLanguageOption> = listOf(
         AppLanguageOption("", "System Default"),
-        AppLanguageOption("zh-TW", "繁體中文"),
+        AppLanguageOption("zh-HK", "繁體中文 (香港)"),
         AppLanguageOption("zh-CN", "简体中文"),
         AppLanguageOption("en", "English"),
         AppLanguageOption("es", "Español"),
         AppLanguageOption("ja", "日本語"),
         AppLanguageOption("ko", "한국어"),
+        AppLanguageOption("fr", "Français"),
+        AppLanguageOption("de", "Deutsch"),
+        AppLanguageOption("ru", "Русский"),
+        AppLanguageOption("pt-BR", "Português (Brasil)"),
+        AppLanguageOption("ar", "العربية"),
+        AppLanguageOption("vi", "Tiếng Việt"),
     )
 
     fun wrapContext(base: Context): Context {
@@ -37,5 +43,10 @@ object LocaleHelper {
         } else {
             Locale.forLanguageTag(tag)
         }
+    }
+
+    fun displayNameForTag(tag: String, systemDefaultLabel: String): String {
+        if (tag.isBlank()) return systemDefaultLabel
+        return supportedLanguages.firstOrNull { it.tag == tag }?.nativeName ?: tag
     }
 }
